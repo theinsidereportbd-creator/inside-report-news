@@ -64,7 +64,7 @@ def load_items(path):
         link = str(pick(it, "link", "url", "u")).strip()
         if not title or not link:
             continue
-        outlet = str(pick(it, "outlet", "source", "name", "o")).strip()
+        outlet = str(pick(it, "outlet", "source", "name", "o", "s")).strip()
         dom = domain(link)
         if not outlet or outlet in ("অজানা", "unknown"):
             outlet = dom or "অজানা"
@@ -72,7 +72,7 @@ def load_items(path):
         if is_video_channel(dom) and not own:
             continue
         region = str(pick(it, "region", "r")).strip()
-        when = parse_time(pick(it, "published", "time", "date", "ts", "pubDate", "p"))
+        when = parse_time(pick(it, "published", "time", "date", "ts", "pubDate", "p", "d"))
         items.append({"title": title, "link": link, "outlet": outlet, "region": region, "when": when, "own": own})
     return items
 
