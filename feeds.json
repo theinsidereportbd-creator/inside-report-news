@@ -170,27 +170,27 @@
     "url": "https://www.abc.net.au/news/feed/2942460/rss.xml"
   },
   {
-    "name": "Risingbd (বাংলা)",
-    "region": "South Asia",
-    "type": "Portal",
-    "url": "https://www.risingbd.com/rss/rss.xml"
-  },
-  {
     "name": "Bangladesh Journal (বাংলা)",
     "region": "South Asia",
     "type": "Portal",
     "url": "https://www.bd-journal.com/feed/latest-rss.xml"
   },
   {
-    "name": "Bangla Tribune (বাংলা)",
+    "name": "BBC Bangla (বাংলা)",
     "region": "South Asia",
-    "type": "Portal",
-    "url": "https://www.banglatribune.com/feed"
+    "type": "TV / Portal",
+    "url": "https://feeds.bbci.co.uk/bengali/rss.xml"
   },
   {
-    "name": "Daily Bangladesh (বাংলা)",
+    "name": "DW Bangla (বাংলা)",
+    "region": "Europe",
+    "type": "TV / Portal",
+    "url": "https://rss.dw.com/rdf/rss-bn-all"
+  },
+  {
+    "name": "BD24Live (বাংলা)",
     "region": "South Asia",
     "type": "Portal",
-    "url": "https://www.daily-bangladesh.com/rss/rss.xml"
+    "url": "https://www.bd24live.com/bangla/feed"
   }
 ]
