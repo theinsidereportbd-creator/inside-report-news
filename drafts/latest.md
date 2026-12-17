@@ -1,9 +1,9 @@
-# The Inside - খসড়া তালিকা (2026-12-18 04:27 BST)
+# The Inside - খসড়া তালিকা (2026-12-18 04:30 BST)
 
 এটি যাচাই নয়, বাছাই। ✓ বা ⚠ চিহ্ন শুধু বলে কয়টি পত্রিকা একই ঘটনা ছেপেছে।
 চূড়ান্ত যাচাই (মূল সূত্র মিলানো) Claude ও সম্পাদকের কাজ, তার আগে কিছু প্রকাশ করা যাবে না।
 
-মোট ঘটনা: 250 | যাচাই-যোগ্য (২+ সূত্র): 6
+মোট ঘটনা: 264 | যাচাই-যোগ্য (২+ সূত্র): 6
 
 ## রাজনীতি (3)
 
@@ -29,7 +29,7 @@
   - অবস্থা: ⚠ একক সূত্র, যাচাই জরুরি (1টি পত্রিকা)
   - bd-journal.com: https://www.bd-journal.com/bangladesh/317289/শরীয়তপুরে-কার্যক্রম-নিষিদ্ধ-আওয়ামী-লীগের-সঙ্গে-পুলিশ-বিজিবির-সংঘর্ষ
 
-## আন্তর্জাতিক (245)
+## আন্তর্জাতিক (259)
 
 - **ICC seeks arrest of two Venezuelan officials for crimes against humanity**
   - অবস্থা: ✓ একাধিক সূত্র (3টি পত্রিকা)
@@ -123,6 +123,10 @@
   - অবস্থা: ⚠ একক সূত্র, যাচাই জরুরি (1টি পত্রিকা)
   - abc.net.au: https://www.abc.net.au/news/2026-12-16/sports-react-to-potential-cuts-from-brisbane-olympics/107507484
 
+- **Au revoir, Emily in Paris! The series' economic and cultural impact on France**
+  - অবস্থা: ⚠ একক সূত্র, যাচাই জরুরি (1টি পত্রিকা)
+  - france24.com: https://www.france24.com/en/tv-shows/france-in-focus/20261217-au-revoir-emily-in-paris-the-series-economic-and-cultural-impact-on-france
+
 - **Aussies back 'freak of nature' Starc against NZ despite injury scare**
   - অবস্থা: ⚠ একক সূত্র, যাচাই জরুরি (1টি পত্রিকা)
   - abc.net.au: https://www.abc.net.au/news/2026-12-18/cricket-australia-new-zealand-second-test-adelaide-oval-day-two/107514876
@@ -130,6 +134,10 @@
 - **Bank of Japan to raise rates to 31-year high, signal more hikes**
   - অবস্থা: ⚠ একক সূত্র, যাচাই জরুরি (1টি পত্রিকা)
   - channelnewsasia.com: https://www.channelnewsasia.com/business/bank-japan-raise-rates-31-year-high-signal-more-hikes-6724111
+
+- **Banksy: New artwork unveiled in Wales**
+  - অবস্থা: ⚠ একক সূত্র, যাচাই জরুরি (1টি পত্রিকা)
+  - france24.com: https://www.france24.com/en/video/20261217-banksy-new-artwork-unveiled-in-wales
 
 - **Billionaire Patrick Drahi to lose control of Optimum Communications in bankruptcy**
   - অবস্থা: ⚠ একক সূত্র, যাচাই জরুরি (1টি পত্রিকা)
@@ -178,6 +186,10 @@
 - **China’s military sought banned Nvidia chips for shadowy air base, records show**
   - অবস্থা: ⚠ একক সূত্র, যাচাই জরুরি (1টি পত্রিকা)
   - washingtonpost.com: https://www.washingtonpost.com/world/2026/12/16/chinas-military-sought-banned-nvidia-chips-shadowy-air-base-records-show/
+
+- **Comics to the rescue: The antidote for a post-literate world?**
+  - অবস্থা: ⚠ একক সূত্র, যাচাই জরুরি (1টি পত্রিকা)
+  - france24.com: https://www.france24.com/en/tv-shows/the-debate/20261217-comics-to-the-rescue-the-antidote-for-a-post-literate-world
 
 - **Commentary: A one-sided US trade deal? Vietnam is looking at the bigger picture**
   - অবস্থা: ⚠ একক সূত্র, যাচাই জরুরি (1টি পত্রিকা)
@@ -302,6 +314,11 @@
 - **France honors Holocaust survivor, amid row over far-right attendees**
   - অবস্থা: ⚠ একক সূত্র, যাচাই জরুরি (1টি পত্রিকা)
   - dw.com: https://www.dw.com/en/france-honors-holocaust-survivor-amid-row-over-far-right-attendees/a-80250799?maca=en-rss-en-all-1573-rdf
+
+- **France scraps legal obligation for married couples to have sex**
+  - অবস্থা: ⚠ একক সূত্র, যাচাই জরুরি (1টি পত্রিকা)
+  - france24.com: https://www.france24.com/en/france/20261217-france-scraps-legal-obligation-for-married-couples-to-have-sex
+  - france24.com: https://www.france24.com/en/video/20261217-france-ends-legal-obligation-for-married-couples-to-have-sex
 
 - **France scraps notion of marital duty to have sex**
   - অবস্থা: ⚠ একক সূত্র, যাচাই জরুরি (1টি পত্রিকা)
@@ -492,6 +509,10 @@
   - অবস্থা: ⚠ একক সূত্র, যাচাই জরুরি (1টি পত্রিকা)
   - scmp.com: https://www.scmp.com/news/us/diplomacy/article/3378525/lutnick-rejects-allegations-weak-china-chip-controls-fiery-us-senate-hearing
 
+- **Lutnick grilled in US Senate over Nvidia scandal**
+  - অবস্থা: ⚠ একক সূত্র, যাচাই জরুরি (1টি পত্রিকা)
+  - france24.com: https://www.france24.com/en/tv-shows/business/20261217-lutnick-grilled-in-us-senate-over-nvidia-scandal
+
 - **Macron condemns Le Pen’s father at ceremony for Holocaust survivor**
   - অবস্থা: ⚠ একক সূত্র, যাচাই জরুরি (1টি পত্রিকা)
   - theguardian.com: https://www.theguardian.com/world/2026/dec/17/ginette-kolinka-holocaust-survivor-tribute-macron-national-rally
@@ -575,6 +596,10 @@
 - **No deal on next UN leader - as Guterres prepares to step down**
   - অবস্থা: ⚠ একক সূত্র, যাচাই জরুরি (1টি পত্রিকা)
   - news.sky.com: https://news.sky.com/story/no-agreement-on-next-un-leader-as-guterres-prepares-to-step-down-13624607
+
+- **Nvidia scandal: US to indict suspected Chinese spy Alice Huang, top US official says**
+  - অবস্থা: ⚠ একক সূত্র, যাচাই জরুরি (1টি পত্রিকা)
+  - france24.com: https://www.france24.com/en/americas/20261217-us-to-indict-alice-huang-chinese-businesswoman-in-nvidia-scandal-commerce-secretary-says
 
 - **Nvidia shares jump as Lutnick defends China chip controls**
   - অবস্থা: ⚠ একক সূত্র, যাচাই জরুরি (1টি পত্রিকা)
@@ -728,6 +753,10 @@
   - অবস্থা: ⚠ একক সূত্র, যাচাই জরুরি (1টি পত্রিকা)
   - euronews.com: https://www.euronews.com/video/2026/12/17/south-korea-santa-and-rudolph-take-christmas-underwater-at-seoul-aquarium
 
+- **Spanish police raid Vox headquarters in EU fraud investigation**
+  - অবস্থা: ⚠ একক সূত্র, যাচাই জরুরি (1টি পত্রিকা)
+  - france24.com: https://www.france24.com/en/europe/20261217-spanish-police-raid-vox-headquarters-in-eu-fraud-investigation
+
 - **Stocks surge, Nasdaq jumps about 4% as tech powers rally**
   - অবস্থা: ⚠ একক সূত্র, যাচাই জরুরি (1টি পত্রিকা)
   - channelnewsasia.com: https://www.channelnewsasia.com/business/stocks-surge-nasdaq-jumps-about-4-tech-powers-rally-6724121
@@ -760,6 +789,10 @@
   - অবস্থা: ⚠ একক সূত্র, যাচাই জরুরি (1টি পত্রিকা)
   - dawn.com: https://www.dawn.com/news/2051763/the-quaid-2026
 
+- **The publishing industry's next chapter: How AI is transforming the sector**
+  - অবস্থা: ⚠ একক সূত্র, যাচাই জরুরি (1টি পত্রিকা)
+  - france24.com: https://www.france24.com/en/tv-shows/people-profit/20261217-the-publishing-industry-s-next-chapter-how-ai-is-transforming-the-sector
+
 - **The tussle over a text: behind the China-US-Russia peace declaration**
   - অবস্থা: ⚠ একক সূত্র, যাচাই জরুরি (1টি পত্রিকা)
   - scmp.com: https://www.scmp.com/news/china/diplomacy/article/3378503/tussle-over-text-behind-china-us-russia-peace-declaration
@@ -788,6 +821,10 @@
   - অবস্থা: ⚠ একক সূত্র, যাচাই জরুরি (1টি পত্রিকা)
   - nytimes.com: https://www.nytimes.com/2026/12/17/world/europe/zelensky-trump-peace-talks.html
 
+- **Trump claims will veto Epstein bill 'again and again'**
+  - অবস্থা: ⚠ একক সূত্র, যাচাই জরুরি (1টি পত্রিকা)
+  - france24.com: https://www.france24.com/en/video/20261217-trump-claims-will-veto-epstein-bill-again-and-again
+
 - **Trump envoy stalls wrongful detention designations for Americans in Russia, insiders say**
   - অবস্থা: ⚠ একক সূত্র, যাচাই জরুরি (1টি পত্রিকা)
   - scmp.com: https://www.scmp.com/news/world/united-states-canada/article/3378533/trump-envoy-stalls-wrongful-detention-designations-americans-russia-insiders-say
@@ -815,6 +852,10 @@
 - **Trump’s Epstein veto was political masochism – and Republicans are no longer joining**
   - অবস্থা: ⚠ একক সূত্র, যাচাই জরুরি (1টি পত্রিকা)
   - theguardian.com: https://www.theguardian.com/us-news/2026/dec/17/trump-veto-epstein-files-act
+
+- **Tunisians mark uprising's anniversary with protests over deteriorating conditions**
+  - অবস্থা: ⚠ একক সূত্র, যাচাই জরুরি (1টি পত্রিকা)
+  - france24.com: https://www.france24.com/en/tunisians-mark-uprising-s-anniversary-with-protests-over-deteriorating-conditions
 
 - **Turn Your Rising Home Equity Into Cash You Can Use**
   - অবস্থা: ⚠ একক সূত্র, যাচাই জরুরি (1টি পত্রিকা)
@@ -848,6 +889,10 @@
   - অবস্থা: ⚠ একক সূত্র, যাচাই জরুরি (1টি পত্রিকা)
   - straitstimes.com: https://www.straitstimes.com/world/europe/uk-rejoining-eu-one-of-several-options-says-burnham
 
+- **UK's Burnham wants to scrap 700-year old House of Lords. Here's what that means**
+  - অবস্থা: ⚠ একক সূত্র, যাচাই জরুরি (1টি পত্রিকা)
+  - france24.com: https://www.france24.com/en/europe/20261217-uk-pm-burnham-presents-plan-to-scrap-700-year-old-house-of-lords
+
 - **UN envoys demand Israeli withdrawal from Syria after peacekeepers killed**
   - অবস্থা: ⚠ একক সূত্র, যাচাই জরুরি (1টি পত্রিকা)
   - aljazeera.com: https://www.aljazeera.com/news/2026/12/17/un-envoys-demand-israeli-withdrawal-from-syria-after-peacekeepers-killed?traffic_source=rss
@@ -863,6 +908,10 @@
 - **US Census shows lowest migration rate in 72 years amid deportation blitz**
   - অবস্থা: ⚠ একক সূত্র, যাচাই জরুরি (1টি পত্রিকা)
   - aljazeera.com: https://www.aljazeera.com/news/2026/12/17/us-census-shows-lowest-migration-rate-in-72-years-amid-deportation-blitz?traffic_source=rss
+
+- **US Congress override veto of Epstein bill**
+  - অবস্থা: ⚠ একক সূত্র, যাচাই জরুরি (1টি পত্রিকা)
+  - france24.com: https://www.france24.com/en/tv-shows/a-propos/20261217-us-congress-override-veto-of-epstein-bill
 
 - **US Congress overrides Trump’s Epstein veto in show of bipartisan defiance**
   - অবস্থা: ⚠ একক সূত্র, যাচাই জরুরি (1টি পত্রিকা)
@@ -907,6 +956,10 @@
 - **US ‘most likely’ broke war laws hiding troops in Gulf hotels: Report**
   - অবস্থা: ⚠ একক সূত্র, যাচাই জরুরি (1টি পত্রিকা)
   - aljazeera.com: https://www.aljazeera.com/news/2026/12/17/us-most-likely-broke-war-laws-hiding-troops-in-gulf-hotels-report?traffic_source=rss
+
+- **Uganda arrests ex-army chief and opposition leader Muntu, army says**
+  - অবস্থা: ⚠ একক সূত্র, যাচাই জরুরি (1টি পত্রিকা)
+  - france24.com: https://www.france24.com/en/video/20261217-uganda-arrests-ex-army-chief-and-opposition-leader-muntu-army-says
 
 - **Ukraine's Zelenskiy speaks to new Israeli PM Eisenkot**
   - অবস্থা: ⚠ একক সূত্র, যাচাই জরুরি (1টি পত্রিকা)
@@ -1019,6 +1072,10 @@
 - **‘You’re hurting your country’: Lutnick grilled over Nvidia scandal**
   - অবস্থা: ⚠ একক সূত্র, যাচাই জরুরি (1টি পত্রিকা)
   - aljazeera.com: https://www.aljazeera.com/news/2026/12/17/youre-hurting-your-country-lutnick-grilled-over-nvidia-scandal?traffic_source=rss
+
+- **🔴 US Senate and House defy Trump with vote to override veto of Epstein transparency bill**
+  - অবস্থা: ⚠ একক সূত্র, যাচাই জরুরি (1টি পত্রিকা)
+  - france24.com: https://www.france24.com/en/americas/20261217-us-house-has-enough-votes-to-override-trump-veto-of-epstein-bill
 
 ## আমাদের নিজস্ব প্রকাশনা (23), যাচাইয়ের গণনার বাইরে
 
