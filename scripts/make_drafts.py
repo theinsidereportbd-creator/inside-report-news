@@ -26,7 +26,7 @@ CATS = [
                "election", "parliament", "bnp", "awami", "jamaat", "minister", "government"]),
     ("অর্থনীতি", ["ডলার", "রিজার্ভ", "মূল্যস্ফীতি", "বাজেট", "ব্যাংক", "শেয়ারবাজার", "রপ্তানি", "আমদানি",
                 "রেমিট্যান্স", "টাকা", "দাম", "বিনিয়োগ",
-                "economy", "bank", "inflation", "budget", "export", "taka", "remittance"]),
+                "economy", "tax", "import", "bank", "inflation", "budget", "export", "taka", "remittance"]),
     ("আন্তর্জাতিক", ["ভারত", "যুক্তরাষ্ট্র", "চীন", "রাশিয়া", "ইসরায়েল", "গাজা", "ইউক্রেন", "পাকিস্তান",
                   "মিয়ানমার", "রোহিঙ্গা", "ইরান", "জাতিসংঘ", "ট্রাম্প", "মোদি", "নেপাল",
                   "india", "china", "russia", "israel", "gaza", "ukraine", "pakistan", "myanmar",
@@ -63,11 +63,45 @@ def load_items(path):
         link = str(pick(it, "link", "url", "u")).strip()
         if not title or not link:
             continue
-        outlet = str(pick(it, "outlet", "source", "name", "o")).strip() or "অজানা"
+        outlet = str(pick(it, "outlet", "source", "name", "o")).strip()
+        dom = domain(link)
+        if not outlet or outlet in ("অজানা", "unknown"):
+            outlet = dom or "অজানা"
+        if is_own(title, dom):
+            continue
         region = str(pick(it, "region", "r")).strip()
         when = parse_time(pick(it, "published", "time", "date", "ts", "pubDate", "p"))
         items.append({"title": title, "link": link, "outlet": outlet, "region": region, "when": when})
     return items
+
+
+OWN_DOMAINS = ("theinsidereportbd",)
+OWN_TITLE = ("inside report bd", "theinsidereportbd", "tir_bd", "tir-bd")
+BD_EN = ("thedailystar.net", "tbsnews.net", "dhakatribune.com", "bdnews24.com", "prothomalo.com",
+         "newagebd.net", "observerbd.com", "thefinancialexpress.com.bd", "daily-sun.com", "unb.com.bd",
+         "bssnews.net", "dailyasianage.com", "newnation.live", "bangladeshpost.net", "risingbd.com")
+
+
+def domain(link):
+    m = re.match(r"https?://([^/]+)", link)
+    return m.group(1).lower().removeprefix("www.") if m else ""
+
+
+def is_own(title, dom):
+    t = title.lower()
+    return any(o in dom for o in OWN_DOMAINS) or any(o in t for o in OWN_TITLE)
+
+
+def is_foreign(it):
+    """ইংরেজি শিরোনাম + বিদেশি সাইট = আন্তর্জাতিক।"""
+    dom = domain(it["link"])
+    latin = len(re.findall(r"[A-Za-z]", it["title"]))
+    bangla = len(re.findall(r"[\u0980-\u09FF]", it["title"]))
+    if bangla > latin:
+        return False
+    if dom.endswith(".bd") or any(b in dom for b in BD_EN):
+        return False
+    return latin > 10
 
 
 def parse_time(v):
@@ -100,6 +134,8 @@ def jaccard(a, b):
 
 
 def category(it):
+    if is_foreign(it):
+        return "আন্তর্জাতিক"
     text = (it["title"] + " ").lower()
     for name, keys in CATS:
         if any(k in text for k in keys):
