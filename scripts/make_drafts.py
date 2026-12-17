@@ -13,6 +13,7 @@ from pathlib import Path
 
 SRC = Path(sys.argv[1]) if len(sys.argv) > 1 else Path("docs/news.json")
 OUT_DIR = Path(sys.argv[2]) if len(sys.argv) > 2 else Path("drafts")
+OWN_DAYS = 14         # নিজস্ব লেখা/ভিডিও কত দিনের দেখাবে
 HOURS = 36            # শুধু এত ঘণ্টার মধ্যের খবর
 SIM = 0.45            # শিরোনাম কতটা মিললে একই ঘটনা ধরা হবে
 BST = timezone(timedelta(hours=6))
@@ -67,16 +68,17 @@ def load_items(path):
         dom = domain(link)
         if not outlet or outlet in ("অজানা", "unknown"):
             outlet = dom or "অজানা"
-        if is_own(title, dom):
+        own = is_own(title, dom, outlet)
+        if is_video_channel(dom) and not own:
             continue
         region = str(pick(it, "region", "r")).strip()
         when = parse_time(pick(it, "published", "time", "date", "ts", "pubDate", "p"))
-        items.append({"title": title, "link": link, "outlet": outlet, "region": region, "when": when})
+        items.append({"title": title, "link": link, "outlet": outlet, "region": region, "when": when, "own": own})
     return items
 
 
 OWN_DOMAINS = ("theinsidereportbd",)
-OWN_TITLE = ("inside report bd", "theinsidereportbd", "tir_bd", "tir-bd")
+OWN_TITLE = ("the inside", "inside report bd", "theinsidereportbd", "tir_bd", "tir-bd")
 BD_EN = ("thedailystar.net", "tbsnews.net", "dhakatribune.com", "bdnews24.com", "prothomalo.com",
          "newagebd.net", "observerbd.com", "thefinancialexpress.com.bd", "daily-sun.com", "unb.com.bd",
          "bssnews.net", "dailyasianage.com", "newnation.live", "bangladeshpost.net", "risingbd.com")
@@ -87,9 +89,13 @@ def domain(link):
     return m.group(1).lower().removeprefix("www.") if m else ""
 
 
-def is_own(title, dom):
-    t = title.lower()
+def is_own(title, dom, outlet=""):
+    t = (title + " " + outlet).lower()
     return any(o in dom for o in OWN_DOMAINS) or any(o in t for o in OWN_TITLE)
+
+
+def is_video_channel(dom):
+    return "youtube.com" in dom or "youtu.be" in dom   # অন্য চ্যানেল সংবাদ-সূত্র নয় or any(o in t for o in OWN_TITLE)
 
 
 def is_foreign(it):
@@ -165,7 +171,9 @@ def cluster(items):
 def main():
     items = load_items(SRC)
     now = datetime.now(timezone.utc)
-    recent = [i for i in items if i["when"] is None or now - i["when"] <= timedelta(hours=HOURS)]
+    recent_all = [i for i in items if i["when"] is None or now - i["when"] <= timedelta(days=OWN_DAYS if i["own"] else 0, hours=0 if i["own"] else HOURS)]
+    own = sorted([i for i in recent_all if i["own"]], key=lambda i: i["when"] or now, reverse=True)
+    recent = [i for i in recent_all if not i["own"]]
     groups = cluster(recent)
     by_cat = {c: [] for c in ORDER}
     for g in groups:
@@ -192,11 +200,18 @@ def main():
             for it in g["items"][:6]:
                 lines.append(f"  - {it['outlet']}: {it['link']}")
             lines.append("")
+    if own:
+        lines += [f"## আমাদের নিজস্ব প্রকাশনা ({len(own)}), যাচাইয়ের গণনার বাইরে", ""]
+        for it in own[:20]:
+            d = it["when"].astimezone(BST).strftime("%d %b") if it["when"] else ""
+            lines.append(f"- {it['title']} ({d})")
+            lines.append(f"  - {it['link']}")
+        lines.append("")
     OUT_DIR.mkdir(parents=True, exist_ok=True)
     text = "\n".join(lines)
     (OUT_DIR / "latest.md").write_text(text, encoding="utf-8")
     (OUT_DIR / f"{datetime.now(BST).strftime('%Y-%m-%d')}.md").write_text(text, encoding="utf-8")
-    print(f"ok: {len(items)} items, {len(recent)} recent, {len(groups)} stories")
+    print(f"ok: {len(items)} items, {len(recent)} recent, {len(groups)} stories, {len(own)} own")
 
 
 if __name__ == "__main__":
