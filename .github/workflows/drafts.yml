@@ -1,0 +1,33 @@
+name: Make drafts
+
+on:
+  workflow_run:
+    workflows: ["Update news"]
+    types: [completed]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: make-drafts
+  cancel-in-progress: true
+
+jobs:
+  drafts:
+    if: ${{ github.event_name == 'workflow_dispatch' || github.event.workflow_run.conclusion == 'success' }}
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Build drafts
+        run: python scripts/make_drafts.py docs/news.json drafts
+      - name: Commit drafts
+        run: |
+          git config user.name "news-desk-bot"
+          git config user.email "news-desk-bot@users.noreply.github.com"
+          git add drafts
+          git diff --cached --quiet || git commit -m "Update drafts"
+          git push
