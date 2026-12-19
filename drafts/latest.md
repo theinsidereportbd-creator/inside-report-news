@@ -1,9 +1,9 @@
-# The Inside - খসড়া তালিকা (2026-12-19 04:49 BST)
+# The Inside - খসড়া তালিকা (2026-12-19 07:46 BST)
 
 এটি যাচাই নয়, বাছাই। ✓ বা ⚠ চিহ্ন শুধু বলে কয়টি পত্রিকা একই ঘটনা ছেপেছে।
 চূড়ান্ত যাচাই (মূল সূত্র মিলানো) Claude ও সম্পাদকের কাজ, তার আগে কিছু প্রকাশ করা যাবে না।
 
-মোট ঘটনা: 270 | যাচাই-যোগ্য (২+ সূত্র): 8
+মোট ঘটনা: 287 | যাচাই-যোগ্য (২+ সূত্র): 6
 
 ## রাজনীতি (8)
 
@@ -65,21 +65,16 @@
   - অবস্থা: ⚠ একক সূত্র, যাচাই জরুরি (1টি পত্রিকা)
   - Bangladesh Journal (বাংলা): https://www.bd-journal.com/politics/317327/হাদি-হত্যার-বিচার-না-হলে-সরকারের-গ্রহণযোগ্যতা-থাকবে-না-শফিকুর-রহমান
 
-## আন্তর্জাতিক (253)
+## আন্তর্জাতিক (270)
 
-- **Luigi Mangione sentenced to 35 years in prison in killing of UnitedHealthcare CEO**
-  - অবস্থা: ✓ একাধিক সূত্র (4টি পত্রিকা)
-  - The Guardian: https://www.theguardian.com/us-news/2026/dec/18/luigi-mangione-sentencing
-  - France 24: https://www.france24.com/en/americas/20261218-luigi-mangione-sentenced-35-years-in-prison-over-healthcare-ceo-killing
-  - DW News: https://www.dw.com/en/luigi-mangione-gets-35-years-in-prison-over-healthcare-ceo-killing/a-80263160?maca=en-rss-en-all-1573-rdf
-  - Channel NewsAsia: https://www.channelnewsasia.com/world/luigi-mangione-murder-case-sentencing-35-years-6726111
-
-- **Luigi Mangione sentenced to more than 35 years in prison for killing healthcare CEO**
-  - অবস্থা: ✓ একাধিক সূত্র (4টি পত্রিকা)
+- **Mangione sentenced to 35 years in killing of UnitedHealthcare CEO**
+  - অবস্থা: ✓ একাধিক সূত্র (6টি পত্রিকা)
+  - Al Jazeera: https://www.aljazeera.com/video/newsfeed/2026/12/19/mangione-sentenced-to-35-years-in-killing-of-unitedhealthcare-ceo?traffic_source=rss
   - BBC News: https://www.bbc.co.uk/news/articles/ck1l00re22gyo?at_medium=RSS&at_campaign=rss
-  - The Guardian: https://www.theguardian.com/us-news/live/2026/dec/18/luigi-mangione-sentencing-updates
   - South China Morning Post: https://www.scmp.com/news/world/united-states-canada/article/3378682/luigi-mangione-sentenced-more-35-years-killing-us-health-insurance-ceo
   - Al Jazeera: https://www.aljazeera.com/news/2026/12/18/luigi-mangione-sentenced-to-over-35-years-after-health-exec-killing?traffic_source=rss
+  - France 24: https://www.france24.com/en/americas/20261218-luigi-mangione-sentenced-35-years-in-prison-over-healthcare-ceo-killing
+  - DW News: https://www.dw.com/en/luigi-mangione-sentenced-to-35-years-over-healthcare-ceo-killing/a-80263160?maca=en-rss-en-all-1573-rdf
 
 - **German States Vote to Explore a Ban on the Far-Right AfD Party**
   - অবস্থা: ✓ একাধিক সূত্র (3টি পত্রিকা)
@@ -87,34 +82,46 @@
   - BBC News: https://www.bbc.co.uk/news/articles/cm7022219kl4o?at_medium=RSS&at_campaign=rss
   - Sky News: https://news.sky.com/story/german-states-back-motion-which-could-lead-to-ban-of-far-right-afd-party-13625362
 
+- **Trump says a meeting with North Korean leader Kim will be arranged next year**
+  - অবস্থা: ✓ একাধিক সূত্র (3টি পত্রিকা)
+  - Channel NewsAsia: https://www.channelnewsasia.com/world/donald-trump-kim-jong-un-meeting-6726571
+  - South China Morning Post: https://www.scmp.com/news/world/united-states-canada/article/3378683/trump-says-meeting-north-koreas-kim-jong-un-will-be-scheduled-next-year
+  - The Straits Times: https://www.straitstimes.com/world/united-states/trump-says-a-meeting-with-north-korean-leader-will-be-scheduled-next-year
+
+- **Chile firefighters, forestry workers get long jail terms for fatal arson**
+  - অবস্থা: ✓ একাধিক সূত্র (2টি পত্রিকা)
+  - Al Jazeera: https://www.aljazeera.com/news/2026/12/19/chile-firefighters-forestry-workers-get-long-jail-terms-for-fatal-arson?traffic_source=rss
+  - BBC News: https://www.bbc.co.uk/news/articles/cw7v2vep53yvo?at_medium=RSS&at_campaign=rss
+
 - **Eight nations call for end to attacks on commercial shipping after talks in Berlin**
   - অবস্থা: ✓ একাধিক সূত্র (2টি পত্রিকা)
   - The Straits Times: https://www.straitstimes.com/world/europe/eight-nations-call-for-end-to-attacks-on-commercial-shipping-after-talks-in-berlin
   - Dawn: https://www.dawn.com/news/2052106/r4-bloc-european-powers-call-for-end-to-attacks-on-commercial-shipping-in-berlin-talks
 
-- **Mauritius agrees ‘roadmap’ with UK over Chagos islands: PM**
+- **Eisenkot says Israel won't leave Gaza for 'foreseeable future'**
   - অবস্থা: ✓ একাধিক সূত্র (2টি পত্রিকা)
-  - Al Jazeera: https://www.aljazeera.com/news/2026/12/18/mauritius-agrees-roadmap-with-uk-over-chagos-islands-pm?traffic_source=rss
-  - Africanews: http://www.africanews.com/2026/12/18/mauritius-and-uk-agree-roadmap-on-chagos-islands-future/
-
-- **Trump administration blacklists Megaspeed unit, in wake of Nvidia chips scandal**
-  - অবস্থা: ✓ একাধিক সূত্র (2টি পত্রিকা)
-  - The Straits Times: https://www.straitstimes.com/world/united-states/trump-administration-blacklists-megaspeed-unit-in-wake-of-nvidia-chips-scandal
-  - South China Morning Post: https://www.scmp.com/news/world/united-states-canada/article/3378679/amid-nvidia-scandal-trump-administration-blacklists-megaspeed-unit
-
-- **Trump says meeting with North Korea’s Kim Jong-un will be scheduled next year**
-  - অবস্থা: ✓ একাধিক সূত্র (2টি পত্রিকা)
-  - South China Morning Post: https://www.scmp.com/news/world/united-states-canada/article/3378683/trump-says-meeting-north-koreas-kim-jong-un-will-be-scheduled-next-year
-  - The Straits Times: https://www.straitstimes.com/world/trump-says-a-meeting-with-north-korean-leader-will-be-scheduled-next-year
-
-- **What will happen to Epstein files after Congress overrides Trump veto?**
-  - অবস্থা: ✓ একাধিক সূত্র (2টি পত্রিকা)
-  - DW News: https://www.dw.com/en/what-will-happen-to-epstein-files-after-congress-overrides-trump-veto/a-80264884?maca=en-rss-en-all-1573-rdf
-  - France 24: https://www.france24.com/en/americas/20261218-congress-overrides-trump-s-veto-of-the-epstein-bill-what-happens-now
+  - Channel NewsAsia: https://www.channelnewsasia.com/world/israel-gaza-war-hamas-eisenkot-6726461
+  - Dawn: https://www.dawn.com/news/2052174/eisenkot-says-israel-will-not-leave-gaza-for-foreseeable-future
 
 - **'Climbed the ladder, then kicked it away': Nikki Haley’s son Nalin faces backlash as he says he does not support legal immigration either**
   - অবস্থা: ⚠ একক সূত্র, যাচাই জরুরি (1টি পত্রিকা)
   - The Times of India: https://timesofindia.indiatimes.com/world/us/climbed-the-ladder-then-kicked-it-away-nikki-haleys-son-nalin-faces-backlash-as-he-says-he-does-not-support-legal-immigration-either/articleshow/136862963.cms
+
+- **'I feel like a beggar' - the financial burden cancer patients face in Kenya**
+  - অবস্থা: ⚠ একক সূত্র, যাচাই জরুরি (1টি পত্রিকা)
+  - BBC News: https://www.bbc.co.uk/news/articles/cme36n37y96yo?at_medium=RSS&at_campaign=rss
+
+- **'It was too late to withdraw': Indonesian caught up in Russia's war just wants to return home**
+  - অবস্থা: ⚠ একক সূত্র, যাচাই জরুরি (1টি পত্রিকা)
+  - Channel NewsAsia: https://www.channelnewsasia.com/asia/indonesia-foreign-mercenaries-tricked-duped-russia-ukraine-war-6660216
+
+- **'No difference': Gadi Eisenkot is coming to the US. Prepare for a diplomatic sleight of hand**
+  - অবস্থা: ⚠ একক সূত্র, যাচাই জরুরি (1টি পত্রিকা)
+  - Middle East Eye: https://www.middleeasteye.net/live-blog/live-blog-update/no-difference-gadi-eisenkot-coming-us-prepare-diplomatic-sleight-hand
+
+- **'Spirit just fell out of my body' - Rihanna details crawling on floor as gunfire hit LA home in new testimony**
+  - অবস্থা: ⚠ একক সূত্র, যাচাই জরুরি (1টি পত্রিকা)
+  - BBC News: https://www.bbc.co.uk/news/articles/cm8686wjj5z7o?at_medium=RSS&at_campaign=rss
 
 - **'তাজমহলের টুকরো' কী ভাবে লন্ডনের নিলাম- ঘরে পৌঁছাল?**
   - অবস্থা: ⚠ একক সূত্র, যাচাই জরুরি (1টি পত্রিকা)
@@ -128,9 +135,17 @@
   - অবস্থা: ⚠ একক সূত্র, যাচাই জরুরি (1টি পত্রিকা)
   - CNN: https://www.fool.com/the-ascent/credit-cards/landing/wells-fargo-reflect-review/?utm_site=theascent&utm_campaign=ta-cc-co-cnn-welref2-ron-5-hp-sfpb&utm_medium=cpc&utm_source=cnn
 
+- **14-year-old Indian-origin tennis player Isha Manchala makes history with Wimbledon title and Florida double sweep**
+  - অবস্থা: ⚠ একক সূত্র, যাচাই জরুরি (1টি পত্রিকা)
+  - The Times of India: https://timesofindia.indiatimes.com/world/us/meet-isha-manchala-the-14-year-old-indian-origin-tennis-player-from-south-carolina-who-became-the-first-american-to-win-wimbledons-under-14-singles-title-and-has-now-swept-two-under-16-titles-in-florida/articleshow/136827619.cms
+
 - **15 women and children drown as migrant boat hits rocks off Lampedusa**
   - অবস্থা: ⚠ একক সূত্র, যাচাই জরুরি (1টি পত্রিকা)
   - France 24: https://www.france24.com/en/video/20261218-15-women-and-children-drown-as-migrant-boat-hits-rocks-off-lampedusa
+
+- **2 years on, why a US drone ‘hellscape’ for Taiwan remains aspirational**
+  - অবস্থা: ⚠ একক সূত্র, যাচাই জরুরি (1টি পত্রিকা)
+  - South China Morning Post: https://www.scmp.com/news/china/military/article/3376748/2-years-why-us-drone-hellscape-taiwan-remains-aspirational
 
 - **2026 in Pictures**
   - অবস্থা: ⚠ একক সূত্র, যাচাই জরুরি (1টি পত্রিকা)
@@ -156,6 +171,10 @@
   - অবস্থা: ⚠ একক সূত্র, যাচাই জরুরি (1টি পত্রিকা)
   - The Times of India: https://timesofindia.indiatimes.com/real-estate/news/a-quebec-mansion-built-for-nhl-star-simon-gagn-in-2008-was-bought-by-new-owners-in-2013-and-remodelled-with-a-stone-exterior-pool-and-outdoor-kitchen-the-lakeside-home-is-now-listed-for-c9-75-million/articleshow/136821264.cms
 
+- **A little boy's thank you letter takes this Indian film to Oscars**
+  - অবস্থা: ⚠ একক সূত্র, যাচাই জরুরি (1টি পত্রিকা)
+  - BBC News: https://www.bbc.co.uk/news/articles/cmde11wk203jo?at_medium=RSS&at_campaign=rss
+
 - **After a rare glimpse inside Gaza, José Andrés says reconstruction 'cannot wait'**
   - অবস্থা: ⚠ একক সূত্র, যাচাই জরুরি (1টি পত্রিকা)
   - NPR: https://www.npr.org/2026/12/18/nx-s1-6083943/jose-andres-gaza-firsthand-account
@@ -164,21 +183,13 @@
   - অবস্থা: ⚠ একক সূত্র, যাচাই জরুরি (1টি পত্রিকা)
   - The Japan Times: https://www.japantimes.co.jp/news/2026/12/18/japan/society/online-games-age-checks/
 
-- **Aid needs rising in Chad as tens of thousands flee Sudan conflict: UN**
+- **Amid Nvidia scandal, Trump administration blacklists Megaspeed unit**
   - অবস্থা: ⚠ একক সূত্র, যাচাই জরুরি (1টি পত্রিকা)
-  - Al Jazeera: https://www.aljazeera.com/news/2026/12/18/aid-needs-rising-in-chad-as-tens-of-thousands-flee-sudan-conflict-un?traffic_source=rss
+  - South China Morning Post: https://www.scmp.com/news/world/united-states-canada/article/3378679/amid-nvidia-scandal-trump-administration-blacklists-megaspeed-unit
 
-- **An eye for an exam? Smart glasses banned from DSE, with violators disqualified**
+- **Ancient churches, Soviet-era landmarks, wine bars: Exploring Yerevan, Armenia, one of the world’s oldest cities**
   - অবস্থা: ⚠ একক সূত্র, যাচাই জরুরি (1টি পত্রিকা)
-  - South China Morning Post: https://www.scmp.com/news/hong-kong/society/article/3378661/eye-exam-smart-glasses-banned-dse-violators-disqualified
-
-- **Analysis: Republican loyalty to Trump in Congress suddenly comes crashing down**
-  - অবস্থা: ⚠ একক সূত্র, যাচাই জরুরি (1টি পত্রিকা)
-  - BBC News: https://www.bbc.co.uk/news/articles/c6n4kkwwvyl3o?at_medium=RSS&at_campaign=rss
-
-- **And the award for passing the buck goes to … Howard Lutnick’s Nvidia testimony**
-  - অবস্থা: ⚠ একক সূত্র, যাচাই জরুরি (1টি পত্রিকা)
-  - The Guardian: https://www.theguardian.com/us-news/2026/dec/18/howard-lutnick-senate-testimony-analysis
+  - Channel NewsAsia: https://www.channelnewsasia.com/lifestyle/travel/yerevan-armenia-travel-guide-things-do-eat-drink-6610316
 
 - **Are Serbia and the EU turning a new page?**
   - অবস্থা: ⚠ একক সূত্র, যাচাই জরুরি (1টি পত্রিকা)
@@ -187,10 +198,6 @@
 - **As data centers boom in Brazil, some Brazilians worry about climate impacts**
   - অবস্থা: ⚠ একক সূত্র, যাচাই জরুরি (1টি পত্রিকা)
   - NPR: https://www.npr.org/2026/12/18/nx-s1-6071035/brazil-us-tech-data-centers-natural-gas
-
-- **As it happened: Hundreds mourn as ‘modest cook’ and subway victim Jacky Liang is buried**
-  - অবস্থা: ⚠ একক সূত্র, যাচাই জরুরি (1টি পত্রিকা)
-  - South China Morning Post: https://www.scmp.com/news/us/article/3378669/father-and-brother-family-prepares-bid-farewell-jacky-liang-jiecai
 
 - **At least 15 migrants dead as dinghy hits rocks off Italian island**
   - অবস্থা: ⚠ একক সূত্র, যাচাই জরুরি (1টি পত্রিকা)
@@ -224,17 +231,17 @@
   - অবস্থা: ⚠ একক সূত্র, যাচাই জরুরি (1টি পত্রিকা)
   - ABC News Australia: https://www.abc.net.au/news/2026-12-19/australia-sri-lanka-odi-rained-out-medical-emergency/107519542
 
-- **Australian auction firm fined A$10 million over 750 misleading car listings**
-  - অবস্থা: ⚠ একক সূত্র, যাচাই জরুরি (1টি পত্রিকা)
-  - The Times of India: https://timesofindia.indiatimes.com/world/australia/an-australian-online-auction-company-advertised-cars-with-incorrect-details-and-undisclosed-faults-after-at-least-750-misleading-descriptions-were-identified-a-court-ordered-it-to-pay-a10-million-in-penalties-and-provide-consumer-redress-/articleshow/136842171.cms
-
 - **Australian inquiry on antisemitism finds no intelligence failures before Bondi Hanukkah shooting**
   - অবস্থা: ⚠ একক সূত্র, যাচাই জরুরি (1টি পত্রিকা)
   - Euronews: https://www.euronews.com/2026/12/18/australian-inquiry-on-antisemitism-finds-no-intelligence-failures-before-bondi-hanukkah-sh
 
-- **Australian of the year Katherine Bennell-Pegg knocked back for mission to International Space Station**
+- **BOJ faces tough road ahead navigating hawkish Fed and weak yen**
   - অবস্থা: ⚠ একক সূত্র, যাচাই জরুরি (1টি পত্রিকা)
-  - The Guardian: https://www.theguardian.com/australia-news/2026/dec/19/australian-of-the-year-katherine-bennell-pegg-knocked-back-for-mission-to-international-space-station
+  - The Japan Times: https://www.japantimes.co.jp/business/2026/12/19/economy/boj-ueda-japanese-economy-focus/
+
+- **Belgian inmates stage prison break worthy of cinema**
+  - অবস্থা: ⚠ একক সূত্র, যাচাই জরুরি (1টি পত্রিকা)
+  - Al Jazeera: https://www.aljazeera.com/video/newsfeed/2026/12/19/belgian-inmates-stage-prison-break-worthy-of-cinema?traffic_source=rss
 
 - **Berlin Christmas market attack reshaped how Germany tackles terror**
   - অবস্থা: ⚠ একক সূত্র, যাচাই জরুরি (1টি পত্রিকা)
@@ -260,29 +267,33 @@
   - অবস্থা: ⚠ একক সূত্র, যাচাই জরুরি (1টি পত্রিকা)
   - Sky News: https://news.sky.com/story/bondi-beach-shooting-inquiry-finds-no-intelligence-failure-before-attack-on-jewish-hanukkah-event-13625223
 
-- **Born or built? Inside the lives of child prodigies and the families behind them**
-  - অবস্থা: ⚠ একক সূত্র, যাচাই জরুরি (1টি পত্রিকা)
-  - Channel NewsAsia: https://www.channelnewsasia.com/cna-insider/insider/born-built-raising-child-prodigies-families-cost-pressures-challenges-6719586
-
 - **Britain's prime minister proposes abolishing the unelected House of Lords**
   - অবস্থা: ⚠ একক সূত্র, যাচাই জরুরি (1টি পত্রিকা)
   - NPR: https://www.npr.org/2026/12/18/nx-s1-6083932/british-prime-minister-proposes-abolishing-house-of-lords
 
-- **Burnham says no royal rift with King Charles over plan to abolish UK House of Lords**
+- **Broken water main causes large sinkhole in Brooklyn, New York, leading to building evacuations**
   - অবস্থা: ⚠ একক সূত্র, যাচাই জরুরি (1টি পত্রিকা)
-  - South China Morning Post: https://www.scmp.com/news/world/europe/article/3378670/burnham-says-no-royal-rift-king-charles-over-plan-abolish-uk-house-lords
+  - Channel NewsAsia: https://www.channelnewsasia.com/world/sinkhole-brooklyn-new-york-evacuations-6726456
+
+- **California goat's six-day hunger strike ends within 20 minutes of reuniting with donkey friend**
+  - অবস্থা: ⚠ একক সূত্র, যাচাই জরুরি (1টি পত্রিকা)
+  - The Times of India: https://timesofindia.indiatimes.com/world/us/a-goat-and-a-donkey-spent-at-least-10-years-together-in-california-before-rescuers-sent-them-to-separate-sanctuaries-the-goat-refused-food-for-six-days-and-began-eating-again-within-20-minutes-of-their-reunion/articleshow/136846925.cms
 
 - **Canada Supreme Court rules random traffic stops 'racial profiling'**
   - অবস্থা: ⚠ একক সূত্র, যাচাই জরুরি (1টি পত্রিকা)
   - DW News: https://www.dw.com/en/canada-supreme-court-rules-random-traffic-stops-racial-profiling/a-80265245?maca=en-rss-en-all-1573-rdf
 
+- **Canada’s commitment to international law stops at Palestine**
+  - অবস্থা: ⚠ একক সূত্র, যাচাই জরুরি (1টি পত্রিকা)
+  - Al Jazeera: https://www.aljazeera.com/opinions/2026/12/18/canadas-commitment-to-international-law-stops-at-palestine?traffic_source=rss
+
+- **Chiikawa and ‘Hormuz shock’ top 2026’s sumo-style consumer rankings**
+  - অবস্থা: ⚠ একক সূত্র, যাচাই জরুরি (1টি পত্রিকা)
+  - The Japan Times: https://www.japantimes.co.jp/life/2026/12/19/lifestyle/hit-products-2026-chiikawa-hormuz-banzuke-nikkei/
+
 - **Children & society’s moral health**
   - অবস্থা: ⚠ একক সূত্র, যাচাই জরুরি (1টি পত্রিকা)
   - Dawn: https://www.dawn.com/news/2052033/children-amp-societys-moral-health
-
-- **Chile firefighters and forestry workers get long jail terms for starting deadly blazes**
-  - অবস্থা: ⚠ একক সূত্র, যাচাই জরুরি (1টি পত্রিকা)
-  - BBC News: https://www.bbc.co.uk/news/articles/cw7v2vep53yvo?at_medium=RSS&at_campaign=rss
 
 - **China launches new remote sensing satellite**
   - অবস্থা: ⚠ একক সূত্র, যাচাই জরুরি (1টি পত্রিকা)
@@ -292,13 +303,13 @@
   - অবস্থা: ⚠ একক সূত্র, যাচাই জরুরি (1টি পত্রিকা)
   - DW News: https://www.dw.com/en/china-warns-japan-to-stop-crossing-the-line-on-taiwan/a-80263067?maca=en-rss-en-all-1573-rdf
 
+- **China’s C919 jet expands network outside mainland China with Macau flights**
+  - অবস্থা: ⚠ একক সূত্র, যাচাই জরুরি (1টি পত্রিকা)
+  - South China Morning Post: https://www.scmp.com/economy/china-economy/article/3378646/chinas-c919-jet-expands-network-outside-mainland-china-macau-flights
+
 - **Chinese chef Liang Jie Cai, who was killed in subway attack, remembered at NYC memorial**
   - অবস্থা: ⚠ একক সূত্র, যাচাই জরুরি (1টি পত্রিকা)
   - BBC News: https://www.bbc.co.uk/news/articles/c6greryl1xlvo?at_medium=RSS&at_campaign=rss
-
-- **Chinese companies hunt for access to AI chips in cat-and-mouse game with U.S.**
-  - অবস্থা: ⚠ একক সূত্র, যাচাই জরুরি (1টি পত্রিকা)
-  - The Japan Times: https://www.japantimes.co.jp/business/2026/12/18/companies/china-companies-us-data-centers/
 
 - **Co-founder of new Asean-linked Hong Kong trade centre previously embroiled in US fraud case**
   - অবস্থা: ⚠ একক সূত্র, যাচাই জরুরি (1টি পত্রিকা)
@@ -316,6 +327,14 @@
   - অবস্থা: ⚠ একক সূত্র, যাচাই জরুরি (1টি পত্রিকা)
   - The Times of India: https://timesofindia.indiatimes.com/science/wildlife/a-weir-built-across-a-stream-in-bradford-in-2005-obstructed-the-movement-of-fish-for-more-than-two-decades-when-conservationists-finally-removed-the-concrete-barrier-fish-were-spotted-moving-upstream-within-an-hour/articleshow/136819307.cms
 
+- **Court deals Trump setback in effort to ban foreign students at Harvard**
+  - অবস্থা: ⚠ একক সূত্র, যাচাই জরুরি (1টি পত্রিকা)
+  - The Straits Times: https://www.straitstimes.com/world/united-states/court-deals-trump-setback-in-effort-to-ban-foreign-students-at-harvard
+
+- **Cuba’s GDP collapses, US imposes new sanctions: What we know**
+  - অবস্থা: ⚠ একক সূত্র, যাচাই জরুরি (1টি পত্রিকা)
+  - Al Jazeera: https://www.aljazeera.com/news-analysis/2026/12/18/cubas-gdp-collapses-us-imposes-new-sanctions-what-we-know?traffic_source=rss
+
 - **Cyber attacks could cut off entire cities, warns Canadian PM**
   - অবস্থা: ⚠ একক সূত্র, যাচাই জরুরি (1টি পত্রিকা)
   - Sky News: https://news.sky.com/story/cyber-attacks-could-cut-off-entire-cities-warns-canadian-pm-13625063
@@ -323,6 +342,10 @@
 - **Death toll at Indian coal mine blast rises to 42 as rescue efforts temporarily pause**
   - অবস্থা: ⚠ একক সূত্র, যাচাই জরুরি (1টি পত্রিকা)
   - Euronews: https://www.euronews.com/2026/12/18/death-toll-at-indian-coal-mine-blast-rises-to-42-as-rescue-efforts-temporarily-pause
+
+- **Death toll from mudslide in Peruvian Andes rises to 21**
+  - অবস্থা: ⚠ একক সূত্র, যাচাই জরুরি (1টি পত্রিকা)
+  - Al Jazeera: https://www.aljazeera.com/news/2026/12/19/death-toll-from-mudslide-in-peruvian-andes-rises-to-21?traffic_source=rss
 
 - **Deaths of UN peacekeepers prompt calls for greater accountability**
   - অবস্থা: ⚠ একক সূত্র, যাচাই জরুরি (1টি পত্রিকা)
@@ -332,9 +355,9 @@
   - অবস্থা: ⚠ একক সূত্র, যাচাই জরুরি (1টি পত্রিকা)
   - Euronews: https://www.euronews.com/2026/12/18/denmark-in-talks-with-afghanistan-over-forced-returns-says-immigration-ministry
 
-- **Discovery Bay families weigh hotel stays as water outage enters second day**
+- **Distance stars cap breakout seasons with Aus Athletics awards**
   - অবস্থা: ⚠ একক সূত্র, যাচাই জরুরি (1টি পত্রিকা)
-  - South China Morning Post: https://www.scmp.com/news/hong-kong/society/article/3378675/discovery-bay-families-weigh-hotel-stays-water-outage-enters-second-day
+  - ABC News Australia: https://www.abc.net.au/news/2026-12-19/rose-davies-cameron-myers-australian-athletics-2026-awards/107519660
 
 - **Download maps and keep emergency cash, Canada’s government says amid cyberattacks**
   - অবস্থা: ⚠ একক সূত্র, যাচাই জরুরি (1টি পত্রিকা)
@@ -344,29 +367,21 @@
   - অবস্থা: ⚠ একক সূত্র, যাচাই জরুরি (1টি পত্রিকা)
   - CNN: https://www.lendingtree.com/?splitterid=home-equity&cproduct=he&cchannel=content&csource=cnn&cmethod=heform&ccreative=dreambighomeequity_housemoneystack&placement_name=sectionfronts&ad_headline=dreambighomeequity&ad_image_name=housemoneystack&ctype=sectionfronts&bdst=revshare&mtaid=AC53E&esourceid=6348616
 
-- **Drones, arms exports: What’s in Japan’s new national security strategy?**
+- **Drones hit three ships off Romania, leaving one captain missing**
   - অবস্থা: ⚠ একক সূত্র, যাচাই জরুরি (1টি পত্রিকা)
-  - Al Jazeera: https://www.aljazeera.com/news-analysis/2026/12/18/drones-arms-exports-whats-in-japans-new-national-security-strategy?traffic_source=rss
-
-- **Drowned infants wash ashore as 15 migrants die off Lampedusa**
-  - অবস্থা: ⚠ একক সূত্র, যাচাই জরুরি (1টি পত্রিকা)
-  - Channel NewsAsia: https://www.channelnewsasia.com/world/migrants-drowned-infants-lampedusa-italy-boats-6726186
+  - Al Jazeera: https://www.aljazeera.com/news/2026/12/18/drones-hit-three-ships-off-romania-leaving-one-captain-missing?traffic_source=rss
 
 - **Egypt signs deal with US-backed Board of Peace to train Gaza police**
   - অবস্থা: ⚠ একক সূত্র, যাচাই জরুরি (1টি পত্রিকা)
   - Africanews: http://www.africanews.com/2026/12/18/egypt-signs-deal-with-us-backed-board-of-peace-to-train-gaza-police/
 
-- **Eight people die as floods hit Tanzania's main city**
+- **Eisenkot says India to remain top priority for Israel**
   - অবস্থা: ⚠ একক সূত্র, যাচাই জরুরি (1টি পত্রিকা)
-  - BBC News: https://www.bbc.co.uk/news/articles/ck053336011zo?at_medium=RSS&at_campaign=rss
+  - Middle East Eye: https://www.middleeasteye.net/live-blog/live-blog-update/eisenkot-says-india-remain-top-priority-israel
 
-- **Eisenkot says Israel will not leave Gaza for 'foreseeable future'**
+- **Emotional testimony and an apology: Inside Luigi Mangione’s sentencing**
   - অবস্থা: ⚠ একক সূত্র, যাচাই জরুরি (1টি পত্রিকা)
-  - Dawn: https://www.dawn.com/news/2052174/eisenkot-says-israel-will-not-leave-gaza-for-foreseeable-future
-
-- **Eisenkot: Israeli troops to stay in Gaza, vows to ‘dismantle’ Hamas**
-  - অবস্থা: ⚠ একক সূত্র, যাচাই জরুরি (1টি পত্রিকা)
-  - Al Jazeera: https://www.aljazeera.com/video/newsfeed/2026/12/18/eisenkot-israeli-troops-to-stay-in-gaza-vows-to-dismantle-hamas?traffic_source=rss
+  - BBC News: https://www.bbc.co.uk/news/videos/c68x0x8pp517o?at_medium=RSS&at_campaign=rss
 
 - **Epstein files: Trump says he has ‘nothing to hide’ as Congress overrides veto**
   - অবস্থা: ⚠ একক সূত্র, যাচাই জরুরি (1টি পত্রিকা)
@@ -375,6 +390,10 @@
 - **Equatorial Guinea could send man deported by US back to Eritrea, UN warns**
   - অবস্থা: ⚠ একক সূত্র, যাচাই জরুরি (1টি পত্রিকা)
   - The Guardian: https://www.theguardian.com/us-news/2026/dec/18/equatorial-guinea-eritrea-us-deportation
+
+- **European Space Agency knocks back Australia’s bid to send Katherine Bennell-Pegg to space**
+  - অবস্থা: ⚠ একক সূত্র, যাচাই জরুরি (1টি পত্রিকা)
+  - The Guardian: https://www.theguardian.com/australia-news/2026/dec/19/australian-of-the-year-katherine-bennell-pegg-knocked-back-for-mission-to-international-space-station
 
 - **Europe’s money is getting a makeover, featuring feathers**
   - অবস্থা: ⚠ একক সূত্র, যাচাই জরুরি (1টি পত্রিকা)
@@ -412,11 +431,15 @@
   - অবস্থা: ⚠ একক সূত্র, যাচাই জরুরি (1টি পত্রিকা)
   - The Guardian: https://www.theguardian.com/books/2026/dec/18/copernicus-first-edition-book-found
 
+- **Former Ukrainian commander Zaluzhnyi resigns as ambassador to Britain**
+  - অবস্থা: ⚠ একক সূত্র, যাচাই জরুরি (1টি পত্রিকা)
+  - The Straits Times: https://www.straitstimes.com/world/europe/former-ukrainian-commander-zaluzhnyi-resigns-as-ambassador-to-britain
+
 - **France drops 'conjugal duty' from civil code**
   - অবস্থা: ⚠ একক সূত্র, যাচাই জরুরি (1টি পত্রিকা)
   - DW News: https://www.dw.com/en/france-drops-conjugal-duty-from-civil-code/a-80263733?maca=en-rss-en-all-1573-rdf
 
-- **France passes 2027 budget, Macron's last, ahead of presidential vote**
+- **France passes 2027 budget, Macron’s last, ahead of presidential vote**
   - অবস্থা: ⚠ একক সূত্র, যাচাই জরুরি (1টি পত্রিকা)
   - The Straits Times: https://www.straitstimes.com/world/europe/france-passes-2027-budget-macrons-last-ahead-of-presidential-vote
 
@@ -444,6 +467,10 @@
   - অবস্থা: ⚠ একক সূত্র, যাচাই জরুরি (1টি পত্রিকা)
   - The New York Times: https://www.nytimes.com/2026/12/18/world/europe/germany-new-intelligence-law.html
 
+- **Germany awards Israel's Elbit $5bn in contracts despite protests over its role in Gaza genocide**
+  - অবস্থা: ⚠ একক সূত্র, যাচাই জরুরি (1টি পত্রিকা)
+  - Middle East Eye: https://www.middleeasteye.net/live-blog/live-blog-update/germany-awards-israels-elbit-5bn-contracts-despite-protests-over-its
+
 - **Germany calls for 'safe sea routes' amid Ukraine, Iran wars**
   - অবস্থা: ⚠ একক সূত্র, যাচাই জরুরি (1টি পত্রিকা)
   - DW News: https://www.dw.com/en/germany-calls-for-safe-sea-routes-amid-ukraine-iran-wars/a-80264783?maca=en-rss-en-all-1573-rdf
@@ -460,13 +487,13 @@
   - অবস্থা: ⚠ একক সূত্র, যাচাই জরুরি (1টি পত্রিকা)
   - The Guardian: https://www.theguardian.com/us-news/2026/dec/18/rfk-jr-government-records-samoa-trip
 
-- **Hacking in Poland and U.K. by Secretive Russian Agency Signal Shift**
-  - অবস্থা: ⚠ একক সূত্র, যাচাই জরুরি (1টি পত্রিকা)
-  - The New York Times: https://www.nytimes.com/2026/12/18/world/europe/cyber-attack-uk-poland-fsb-russia.html
-
 - **Haiti: Gangs under pressure, residents still at their mercy**
   - অবস্থা: ⚠ একক সূত্র, যাচাই জরুরি (1টি পত্রিকা)
   - France 24: https://www.france24.com/en/tv-shows/the-observers/20261218-haiti-gangs-pressure-residents-mercy
+
+- **Harvard scientists say Americans already eat more protein than they need but only 6% get enough fibre**
+  - অবস্থা: ⚠ একক সূত্র, যাচাই জরুরি (1টি পত্রিকা)
+  - The Times of India: https://timesofindia.indiatimes.com/science/discovery/harvard-scientists-say-americans-already-eat-more-protein-than-they-need-with-men-averaging-90-to-100-g-a-day-while-only-6-get-enough-fibre-and-the-idea-that-plant-protein-is-incomplete-is-largely-a-myth/articleshow/136840342.cms
 
 - **Head continues Adelaide love affair as NZ bowlers strangle Aussies**
   - অবস্থা: ⚠ একক সূত্র, যাচাই জরুরি (1টি পত্রিকা)
@@ -476,13 +503,21 @@
   - অবস্থা: ⚠ একক সূত্র, যাচাই জরুরি (1টি পত্রিকা)
   - The New York Times: https://www.nytimes.com/video/world/middleeast/100000011333583/hezbollah-demonstrations-shut-down-beirut-streets.html
 
-- **High school pitcher Shoki Oda says he will play for Giants in Japan**
+- **Hezbollah says UN resolution ignores Israeli occupation of south Lebanon**
   - অবস্থা: ⚠ একক সূত্র, যাচাই জরুরি (1টি পত্রিকা)
-  - The Japan Times: https://www.japantimes.co.jp/sports/2026/12/18/baseball/japanese-baseball/shoki-oda-yomiuri-giants-decision/
+  - Middle East Eye: https://www.middleeasteye.net/live-blog/live-blog-update/hezbollah-says-un-resolution-ignores-israeli-occupation-south-lebanon
 
 - **Historic Paris department store BHV Marais enters liquidation process after failed talks**
   - অবস্থা: ⚠ একক সূত্র, যাচাই জরুরি (1টি পত্রিকা)
   - France 24: https://www.france24.com/en/france/20261218-historic-paris-department-store-bhv-marais-enters-liquidation-process-after-failed-talks
+
+- **Houthi shelling kills two, including child, in Yemen's besieged Taiz**
+  - অবস্থা: ⚠ একক সূত্র, যাচাই জরুরি (1টি পত্রিকা)
+  - Middle East Eye: https://www.middleeasteye.net/live-blog/live-blog-update/houthi-shelling-kills-two-including-child-yemens-besieged-taiz
+
+- **Houthis targeted electrical station in Jazan, coalition says**
+  - অবস্থা: ⚠ একক সূত্র, যাচাই জরুরি (1টি পত্রিকা)
+  - Middle East Eye: https://www.middleeasteye.net/live-blog/live-blog-update/houthis-targeted-electrical-station-jazan-coalition-says
 
 - **How Lithuania’s China-Taiwan gamble left it isolated on both sides before its EU presidency**
   - অবস্থা: ⚠ একক সূত্র, যাচাই জরুরি (1টি পত্রিকা)
@@ -492,37 +527,49 @@
   - অবস্থা: ⚠ একক সূত্র, যাচাই জরুরি (1টি পত্রিকা)
   - Al Jazeera: https://www.aljazeera.com/features/2026/12/18/how-unescos-intangible-heritage-list-became-a-political-flashpoint?traffic_source=rss
 
-- **How tricky will it be to scrap the House of Lords?**
-  - অবস্থা: ⚠ একক সূত্র, যাচাই জরুরি (1টি পত্রিকা)
-  - Al Jazeera: https://www.aljazeera.com/video/inside-story/2026/12/18/how-tricky-will-it-be-to-scrap-the-house-of-lords?traffic_source=rss
-
 - **ICC seeks Venezuelan military officials over alleged crimes against humanity**
   - অবস্থা: ⚠ একক সূত্র, যাচাই জরুরি (1টি পত্রিকা)
   - The Washington Post: https://www.washingtonpost.com/world/2026/12/17/icc-seeks-venezuelan-military-officials-over-alleged-crimes-against-humanity/
+
+- **IRGC says ship-to-ship transfers to face 'decisive measures', two tankers hit mines**
+  - অবস্থা: ⚠ একক সূত্র, যাচাই জরুরি (1টি পত্রিকা)
+  - Middle East Eye: https://www.middleeasteye.net/live-blog/live-blog-update/irgc-says-ship-ship-transfers-face-decisive-measures-two-tankers-hit
+
+- **Immigrant detainees sue ICE contractor over wages as low as $3 a shift**
+  - অবস্থা: ⚠ একক সূত্র, যাচাই জরুরি (1টি পত্রিকা)
+  - The Guardian: https://www.theguardian.com/us-news/2026/dec/18/corecivic-lawsuit-wage-theft
+
+- **In Italy, a new generation of peace activists pushes back as European countries rearm**
+  - অবস্থা: ⚠ একক সূত্র, যাচাই জরুরি (1টি পত্রিকা)
+  - NPR: https://www.npr.org/2026/12/18/nx-s1-6079681/in-italy-a-new-generation-of-peace-activists-pushes-back-as-european-countries-rearm
 
 - **India mine explosion deaths rise as hopes fade of finding survivors**
   - অবস্থা: ⚠ একক সূত্র, যাচাই জরুরি (1টি পত্রিকা)
   - Sky News: https://news.sky.com/story/india-mine-explosion-deaths-rise-to-42-as-hopes-fade-of-finding-survivors-13625199
 
-- **Indian-origin entrepreneur founded a Connecticut IT firm in 2001, expanded overseas and earned a Georgia honour**
-  - অবস্থা: ⚠ একক সূত্র, যাচাই জরুরি (1টি পত্রিকা)
-  - The Times of India: https://timesofindia.indiatimes.com/world/us/an-indian-origin-entrepreneur-started-an-it-company-in-his-connecticut-basement-in-2001-and-expanded-it-overseas-srinivas-nimmagadda-later-built-an-indian-restaurant-business-and-earned-a-georgia-state-honour/articleshow/136819357.cms
-
 - **Indian-origin student wins congressional app contest with voice-controlled smart-home AI safeguards**
   - অবস্থা: ⚠ একক সূত্র, যাচাই জরুরি (1টি পত্রিকা)
   - The Times of India: https://timesofindia.indiatimes.com/world/us/an-indian-origin-high-school-student-in-california-designed-an-app-that-lets-people-control-smart-home-devices-by-voice-while-limiting-what-ai-can-do-his-invention-has-won-a-us-congressional-district-contest/articleshow/136817509.cms
-
-- **Indonesian caught up in Russia’s war with Ukraine struggles to return home**
-  - অবস্থা: ⚠ একক সূত্র, যাচাই জরুরি (1টি পত্রিকা)
-  - Channel NewsAsia: https://www.channelnewsasia.com/asia/indonesia-foreign-mercenaries-tricked-duped-russia-ukraine-war-6660216
 
 - **Inside Colossal Biosciences’ Push to Revive Extinct Species**
   - অবস্থা: ⚠ একক সূত্র, যাচাই জরুরি (1টি পত্রিকা)
   - The New York Times: https://www.nytimes.com/2026/12/18/climate/colossal-biosciences-regulations-oversight.html
 
+- **Iran says US continues to arm insurgents, 500 weapons seized**
+  - অবস্থা: ⚠ একক সূত্র, যাচাই জরুরি (1টি পত্রিকা)
+  - Middle East Eye: https://www.middleeasteye.net/live-blog/live-blog-update/iran-says-us-continues-arm-insurgents-500-weapons-seized
+
 - **Iran says it will not yield to US economic pressure**
   - অবস্থা: ⚠ একক সূত্র, যাচাই জরুরি (1টি পত্রিকা)
   - Africanews: http://www.africanews.com/2026/12/18/iran-says-it-will-not-yield-to-us-economic-pressure/
+
+- **Iran war live: Tehran accuses US of arming dissidents, seizes weapons**
+  - অবস্থা: ⚠ একক সূত্র, যাচাই জরুরি (1টি পত্রিকা)
+  - Al Jazeera: https://www.aljazeera.com/news/liveblog/2026/12/19/iran-war-live-tehran-accuses-us-of-arming-dissidents-seizes-weapons?traffic_source=rss
+
+- **Iraq's Kataeb Hezbollah defies government order to disarm and disband**
+  - অবস্থা: ⚠ একক সূত্র, যাচাই জরুরি (1টি পত্রিকা)
+  - Middle East Eye: https://www.middleeasteye.net/live-blog/live-blog-update/iraqs-kataeb-hezbollah-defies-government-order-disarm-and-disband-0
 
 - **Israel approves new West Bank settler plans - but orders illegal homes evacuation**
   - অবস্থা: ⚠ একক সূত্র, যাচাই জরুরি (1টি পত্রিকা)
@@ -540,6 +587,10 @@
   - অবস্থা: ⚠ একক সূত্র, যাচাই জরুরি (1টি পত্রিকা)
   - South China Morning Post: https://www.scmp.com/news/china/diplomacy/article/3378681/jacky-liang-laid-rest-family-and-officials-mourn-his-death
 
+- **Jacky Liang marches put paid to the myth of divided overseas Chinese**
+  - অবস্থা: ⚠ একক সূত্র, যাচাই জরুরি (1টি পত্রিকা)
+  - South China Morning Post: https://www.scmp.com/opinion/world-opinion/article/3378548/jacky-liang-marches-put-paid-myth-divided-overseas-chinese
+
 - **Japan aims to give evacuees access to bathing facilities within 48 hours of disaster**
   - অবস্থা: ⚠ একক সূত্র, যাচাই জরুরি (1টি পত্রিকা)
   - The Japan Times: https://www.japantimes.co.jp/news/2026/12/18/japan/disaster-bathing-access/
@@ -551,6 +602,10 @@
 - **Japan approves sweeping overhaul of its security policy**
   - অবস্থা: ⚠ একক সূত্র, যাচাই জরুরি (1টি পত্রিকা)
   - The Japan Times: https://www.japantimes.co.jp/news/2026/12/18/japan/politics/japan-revises-national-security-documents/
+
+- **Japan considering four income threshold options for elderly medical costs**
+  - অবস্থা: ⚠ একক সূত্র, যাচাই জরুরি (1টি পত্রিকা)
+  - The Japan Times: https://www.japantimes.co.jp/news/2026/12/19/japan/science-health/income-threshold-elderly-medical-costs/
 
 - **Japan embarks on largest postwar military buildup**
   - অবস্থা: ⚠ একক সূত্র, যাচাই জরুরি (1টি পত্রিকা)
@@ -564,17 +619,9 @@
   - অবস্থা: ⚠ একক সূত্র, যাচাই জরুরি (1টি পত্রিকা)
   - The Japan Times: https://www.japantimes.co.jp/culture/2026/12/18/books/japanese-poetry-competitions-senryu/
 
-- **Justin Timberlake tells documentary he was abused as a toddler**
-  - অবস্থা: ⚠ একক সূত্র, যাচাই জরুরি (1টি পত্রিকা)
-  - BBC News: https://www.bbc.co.uk/news/articles/cw05334vvlv8o?at_medium=RSS&at_campaign=rss
-
 - **Kenyan court convicts six Iranians in $62 million meth trafficking case**
   - অবস্থা: ⚠ একক সূত্র, যাচাই জরুরি (1টি পত্রিকা)
   - Africanews: http://www.africanews.com/2026/12/18/kenyan-court-convicts-six-iranians-in-62-million-meth-trafficking-case/
-
-- **Kimchi, bun cha and Asia’s battle for soft power**
-  - অবস্থা: ⚠ একক সূত্র, যাচাই জরুরি (1টি পত্রিকা)
-  - The Japan Times: https://www.japantimes.co.jp/commentary/2026/12/18/world/asias-soft-power-battle/
 
 - **Kiwi tail's awkward shapes enough to heap more pain on Aussie bowlers**
   - অবস্থা: ⚠ একক সূত্র, যাচাই জরুরি (1টি পত্রিকা)
@@ -583,6 +630,10 @@
 - **Koizumi fends off questions on death of GSDF officer following unofficial training**
   - অবস্থা: ⚠ একক সূত্র, যাচাই জরুরি (1টি পত্রিকা)
   - The Japan Times: https://www.japantimes.co.jp/news/2026/12/18/japan/politics/koizumi-gsdf-deaths/
+
+- **LDP drops plan to start Upper House debates on seat cut bill Monday**
+  - অবস্থা: ⚠ একক সূত্র, যাচাই জরুরি (1টি পত্রিকা)
+  - The Japan Times: https://www.japantimes.co.jp/news/2026/12/19/japan/politics/upper-house-debates-seat-cut-bill/
 
 - **Landslide kills 21 in Peru as El Niño causes havoc in Latin America**
   - অবস্থা: ⚠ একক সূত্র, যাচাই জরুরি (1টি পত্রিকা)
@@ -593,21 +644,17 @@
   - Euronews: https://www.euronews.com/video/2026/12/18/latest-news-bulletin-december-18th-2026-evening
   - Euronews: https://www.euronews.com/video/2026/12/18/latest-news-bulletin-december-18th-2026-midday
 
-- **Lazio thrash Frosinone, Inter hammer Lecce ahead of Serie A winter break**
+- **Lebanon and France welcome UN vote on gradual peacekeeper withdrawal**
   - অবস্থা: ⚠ একক সূত্র, যাচাই জরুরি (1টি পত্রিকা)
-  - Channel NewsAsia: https://www.channelnewsasia.com/sport/lazio-thrash-frosinone-inter-hammer-lecce-ahead-serie-winter-break-6726306
+  - Middle East Eye: https://www.middleeasteye.net/live-blog/live-blog-update/lebanon-and-france-welcome-un-vote-gradual-peacekeeper-withdrawal
 
-- **Lebanon cautiously welcomes UN resolution on phased peacekeeper withdrawal**
+- **Live: Head delights home crowd with another Adelaide Oval ton**
   - অবস্থা: ⚠ একক সূত্র, যাচাই জরুরি (1টি পত্রিকা)
-  - Al Jazeera: https://www.aljazeera.com/news/2026/12/18/lebanon-cautiously-welcomes-un-resolution-on-phased-peacekeeper-withdrawal?traffic_source=rss
+  - ABC News Australia: https://www.abc.net.au/news/2026-12-19/australia-vs-new-zealand-second-test-day-three-live-updates/107519736
 
-- **Lebanon peacekeepers to continue missions during 2027 drawdown: UN Security Council**
+- **Luigi Mangione’s sentencing marks end of two-year saga that shocked America**
   - অবস্থা: ⚠ একক সূত্র, যাচাই জরুরি (1টি পত্রিকা)
-  - Channel NewsAsia: https://www.channelnewsasia.com/world/lebanon-peacekeepers-continue-missions-during-2027-drawdown-un-security-council-6726326
-
-- **Lula expected to name Audo Faleiro as Brazil's foreign minister, sources say**
-  - অবস্থা: ⚠ একক সূত্র, যাচাই জরুরি (1টি পত্রিকা)
-  - The Straits Times: https://www.straitstimes.com/world/lula-expected-to-name-audo-faleiro-as-brazils-foreign-minister-sources-say
+  - The Guardian: https://www.theguardian.com/us-news/2026/dec/18/luigi-mangione-sentencing-brian-thompson
 
 - **Maduro urges judge to toss U.S. charges, arguing he is immune from prosecution**
   - অবস্থা: ⚠ একক সূত্র, যাচাই জরুরি (1টি পত্রিকা)
@@ -617,9 +664,17 @@
   - অবস্থা: ⚠ একক সূত্র, যাচাই জরুরি (1টি পত্রিকা)
   - Euronews: https://www.euronews.com/2026/12/18/magnitude-72-earthquake-strikes-off-northern-japan
 
+- **Man who killed Olivia Kim Quinn made emergency call only after firing gun, police now say**
+  - অবস্থা: ⚠ একক সূত্র, যাচাই জরুরি (1টি পত্রিকা)
+  - South China Morning Post: https://www.scmp.com/news/world/united-states-canada/article/3378686/man-who-killed-olivia-kim-quinn-made-emergency-call-only-after-firing-gun-police-now-say
+
 - **Mariners captain says women's side 'left for dead' after club sale**
   - অবস্থা: ⚠ একক সূত্র, যাচাই জরুরি (1টি পত্রিকা)
   - ABC News Australia: https://www.abc.net.au/news/2026-12-18/central-coast-mariners-captain-says-womens-side-left-for-dead/107509104
+
+- **Mauritius and UK agree roadmap on Chagos Islands’ future**
+  - অবস্থা: ⚠ একক সূত্র, যাচাই জরুরি (1টি পত্রিকা)
+  - Africanews: http://www.africanews.com/2026/12/18/mauritius-and-uk-agree-roadmap-on-chagos-islands-future/
 
 - **Mauritius says it has agreed to Chagos Islands ‘road map’ with UK**
   - অবস্থা: ⚠ একক সূত্র, যাচাই জরুরি (1টি পত্রিকা)
@@ -641,9 +696,21 @@
   - অবস্থা: ⚠ একক সূত্র, যাচাই জরুরি (1টি পত্রিকা)
   - The Times of India: https://timesofindia.indiatimes.com/world/us/a-michigan-couple-bought-an-800000-home-in-2022-and-learned-weeks-later-that-an-electrical-substation-was-planned-next-door-an-appraisal-put-its-value-at-571000-and-a-court-has-now-revived-part-of-their-case/articleshow/136858199.cms
 
+- **Michigan woman lost property over unpaid taxes in 2014; court overturns order to return surplus**
+  - অবস্থা: ⚠ একক সূত্র, যাচাই জরুরি (1টি পত্রিকা)
+  - The Times of India: https://timesofindia.indiatimes.com/world/us/a-michigan-woman-lost-her-property-over-17801-in-unpaid-taxes-and-related-charges-in-2014-the-sale-left-91448-after-the-debt-was-covered-but-a-court-has-now-overturned-an-order-to-return-the-money-to-her/articleshow/136821183.cms
+
 - **Minister says Islamabad will become an 'independent' administrative unit 'very soon'**
   - অবস্থা: ⚠ একক সূত্র, যাচাই জরুরি (1টি পত্রিকা)
   - Dawn: https://www.dawn.com/news/2052154/minister-says-islamabad-will-become-an-independent-administrative-unit-very-soon
+
+- **Mourners honour Brooklyn subway station assault victim “Jacky”**
+  - অবস্থা: ⚠ একক সূত্র, যাচাই জরুরি (1টি পত্রিকা)
+  - Al Jazeera: https://www.aljazeera.com/video/newsfeed/2026/12/18/aje-onl-nf_mourners-honour-brooklyn-subway-assault-victim-181226?traffic_source=rss
+
+- **Need Congress to pass defence bill to finish 'the job with Iran', Trump says**
+  - অবস্থা: ⚠ একক সূত্র, যাচাই জরুরি (1টি পত্রিকা)
+  - Middle East Eye: https://www.middleeasteye.net/live-blog/live-blog-update/need-congress-pass-defence-bill-finish-job-iran-trump-says
 
 - **Netanyahu calls for new rally against government after days of violent protests**
   - অবস্থা: ⚠ একক সূত্র, যাচাই জরুরি (1টি পত্রিকা)
@@ -657,21 +724,25 @@
   - অবস্থা: ⚠ একক সূত্র, যাচাই জরুরি (1টি পত্রিকা)
   - The New York Times: https://www.nytimes.com/2026/12/18/world/middleeast/lebanon-hezbollah.html
 
-- **Only 1 in 5 Hong Kong firms meet basic cybersecurity standards for outsourced services**
+- **No easing of Gaza aid restrictions under new Israeli government, aid groups say**
   - অবস্থা: ⚠ একক সূত্র, যাচাই জরুরি (1টি পত্রিকা)
-  - South China Morning Post: https://www.scmp.com/news/hong-kong/society/article/3378656/only-1-5-hong-kong-firms-meet-basic-cybersecurity-standards-outsourced-services
+  - Middle East Eye: https://www.middleeasteye.net/live-blog/live-blog-update/no-easing-gaza-aid-restrictions-under-new-israeli-government-aid-groups
 
-- **OpenAI says its researchers often can't tell what their AI tools decided, even on key choices**
+- **NoMad Singapore brings New York dining glamour to Orchard Road with 4 restaurants and bars, and no dress code**
   - অবস্থা: ⚠ একক সূত্র, যাচাই জরুরি (1টি পত্রিকা)
-  - Channel NewsAsia: https://www.channelnewsasia.com/business/openai-says-its-researchers-often-cant-tell-what-their-ai-tools-decided-even-key-choices-6726351
+  - Channel NewsAsia: https://www.channelnewsasia.com/lifestyle/dining/nomad-singapore-orchard-road-restaurants-bars-6725041
+
+- **Nvidia board consulted US national security officials before Huang’s return**
+  - অবস্থা: ⚠ একক সূত্র, যাচাই জরুরি (1টি পত্রিকা)
+  - The Straits Times: https://www.straitstimes.com/world/united-states/nvidia-board-consulted-us-national-security-officials-before-huangs-return
 
 - **Ordinances stripping KP Assembly speaker of privileges, including immunity from arrest, tabled in Senate**
   - অবস্থা: ⚠ একক সূত্র, যাচাই জরুরি (1টি পত্রিকা)
   - Dawn: https://www.dawn.com/news/2052140/ordinances-stripping-kp-assembly-speaker-of-privileges-including-immunity-from-arrest-tabled-in-senate
 
-- **Oyster Reefs Support More Species: Native oysters boost surface diversity by 50%; findings guide restoration**
+- **Our activist friend got 10 more years in jail and now he's scared we'll forget him**
   - অবস্থা: ⚠ একক সূত্র, যাচাই জরুরি (1টি পত্রিকা)
-  - The Times of India: https://timesofindia.indiatimes.com/science/wildlife/scientists-examined-five-oyster-reefs-in-scotland-and-identified-290-species-they-found-that-habitats-with-native-oysters-supported-50-greater-diversity-of-animals-and-other-organisms-living-on-underwater-surfaces/articleshow/136817157.cms
+  - BBC News: https://www.bbc.co.uk/news/articles/crkgvv488pj9o?at_medium=RSS&at_campaign=rss
 
 - **PSL's big-money raid on IPL stars raises questions over financial sustainability**
   - অবস্থা: ⚠ একক সূত্র, যাচাই জরুরি (1টি পত্রিকা)
@@ -681,10 +752,6 @@
   - অবস্থা: ⚠ একক সূত্র, যাচাই জরুরি (1টি পত্রিকা)
   - Dawn: https://www.dawn.com/news/2052159/pakistan-adb-sign-two-programme-loan-agreements-worth-750-million
 
-- **Palestinian woman with terminal cancer held by Israel for two months for carrying headphones**
-  - অবস্থা: ⚠ একক সূত্র, যাচাই জরুরি (1টি পত্রিকা)
-  - The Guardian: https://www.theguardian.com/world/2026/dec/18/palestinian-woman-with-terminal-cancer-held-by-israel-for-two-months-for-carrying-headphones
-
 - **Paris protesters hold mock funeral for France's university admissions system**
   - অবস্থা: ⚠ একক সূত্র, যাচাই জরুরি (1টি পত্রিকা)
   - Euronews: https://www.euronews.com/video/2026/12/18/paris-protesters-hold-mock-funeral-for-frances-university-admissions-system
@@ -693,25 +760,9 @@
   - অবস্থা: ⚠ একক সূত্র, যাচাই জরুরি (1টি পত্রিকা)
   - Dawn: https://www.dawn.com/news/2052035/petty-behaviour
 
-- **Philippines' vice president removed from post**
-  - অবস্থা: ⚠ একক সূত্র, যাচাই জরুরি (1টি পত্রিকা)
-  - Sky News: https://news.sky.com/story/philippines-vice-president-sara-duterte-removed-from-post-over-unexplained-wealth-13624830
-
 - **Pix of the Day: 18 December, 2026 - Thousands of Haitians flee for shelter**
   - অবস্থা: ⚠ একক সূত্র, যাচাই জরুরি (1টি পত্রিকা)
   - Africanews: http://www.africanews.com/2026/12/18/pix-of-the-day-18-december-2026-thousands-of-haitians-flee-for-shelter/
-
-- **Power cuts hit Russian-annexed Crimea, Russian-held Kherson, Zaporizhzhia, officials say**
-  - অবস্থা: ⚠ একক সূত্র, যাচাই জরুরি (1টি পত্রিকা)
-  - The Straits Times: https://www.straitstimes.com/world/europe/power-cuts-hit-russian-annexed-crimea-russian-held-kherson-zaporizhzhia-officials-say
-
-- **Protesters rally outside Israeli Embassy in Kathmandu**
-  - অবস্থা: ⚠ একক সূত্র, যাচাই জরুরি (1টি পত্রিকা)
-  - Al Jazeera: https://www.aljazeera.com/video/newsfeed/2026/12/18/18-12-sv-nepal-protests-israel-un-peacekeepers-killed-syria?traffic_source=rss
-
-- **Putting guardrails on AI will top Democrats’ agenda in new Congress, says Schumer**
-  - অবস্থা: ⚠ একক সূত্র, যাচাই জরুরি (1টি পত্রিকা)
-  - The Straits Times: https://www.straitstimes.com/world/united-states/putting-guardrails-on-ai-will-top-democrats-agenda-in-new-congress-says-schumer
 
 - **Quick hits: Another Smudge spectacular as Latham gives him a life**
   - অবস্থা: ⚠ একক সূত্র, যাচাই জরুরি (1টি পত্রিকা)
@@ -721,13 +772,13 @@
   - অবস্থা: ⚠ একক সূত্র, যাচাই জরুরি (1টি পত্রিকা)
   - Africanews: http://www.africanews.com/2026/12/18/returning-refugee-doctor-shocked-by-impact-of-aid-cuts-on-kenyan-camp/
 
-- **Rihanna says her 'spirit just fell out of my body' during shooting at her house**
-  - অবস্থা: ⚠ একক সূত্র, যাচাই জরুরি (1টি পত্রিকা)
-  - BBC News: https://www.bbc.co.uk/news/articles/cm8686wjj5z7o?at_medium=RSS&at_campaign=rss
-
 - **Rules for disposing of lithium-ion batteries to be tightened**
   - অবস্থা: ⚠ একক সূত্র, যাচাই জরুরি (1টি পত্রিকা)
   - The Japan Times: https://www.japantimes.co.jp/news/2026/12/18/japan/lithium-ion-battery-disposal/
+
+- **Russia accuses Ukraine of Black Sea escalation**
+  - অবস্থা: ⚠ একক সূত্র, যাচাই জরুরি (1টি পত্রিকা)
+  - The Straits Times: https://www.straitstimes.com/world/europe/russia-accuses-ukraine-of-black-sea-escalation
 
 - **Russia plans limit on foreign mobile traffic as VPN curbs tighten**
   - অবস্থা: ⚠ একক সূত্র, যাচাই জরুরি (1টি পত্রিকা)
@@ -741,9 +792,17 @@
   - অবস্থা: ⚠ একক সূত্র, যাচাই জরুরি (1টি পত্রিকা)
   - Dawn: https://www.dawn.com/news/2052148/sc-suggests-setting-up-forward-thinking-cybercrime-courts-to-ensure-timely-redress-in-harassment-cases
 
-- **Sara Gonzales drops new investigation on H-1B scam, names Indian politician Kandi Srinivasa Reddy as mastermind**
+- **Sara Duterte’s impeachment is no victory for Philippine democracy**
   - অবস্থা: ⚠ একক সূত্র, যাচাই জরুরি (1টি পত্রিকা)
-  - The Times of India: https://timesofindia.indiatimes.com/world/us/sara-gonzales-drops-new-investigation-on-h-1b-scam-names-indian-politician-kandi-srinivasa-reddy-as-mastermind/articleshow/136862128.cms
+  - Al Jazeera: https://www.aljazeera.com/opinions/2026/12/18/sara-dutertes-impeachment-is-no-victory-for-philippine-democracy?traffic_source=rss
+
+- **Scammers posing as buyers steal BTS concert tickets from Ticketmaster accounts; at least S$5,000 lost**
+  - অবস্থা: ⚠ একক সূত্র, যাচাই জরুরি (1টি পত্রিকা)
+  - Channel NewsAsia: https://www.channelnewsasia.com/singapore/bts-concert-ticket-scam-ticketmaster-6726546
+
+- **Scientists discover first new land mammal in the US for 88 years**
+  - অবস্থা: ⚠ একক সূত্র, যাচাই জরুরি (1টি পত্রিকা)
+  - The Guardian: https://www.theguardian.com/environment/2026/dec/18/new-shrew-species-discovered
 
 - **Seabird recordings reveal a new way to detect untracked ships at sea**
   - অবস্থা: ⚠ একক সূত্র, যাচাই জরুরি (1টি পত্রিকা)
@@ -752,10 +811,6 @@
 - **Senate erupts over Fazl's alleged detention as JUI-F seeks report from govt**
   - অবস্থা: ⚠ একক সূত্র, যাচাই জরুরি (1টি পত্রিকা)
   - Dawn: https://www.dawn.com/news/2052160/senate-erupts-over-fazls-alleged-detention-as-jui-f-seeks-report-from-govt
-
-- **Serbia raises death toll from arms factory explosions to 16 people**
-  - অবস্থা: ⚠ একক সূত্র, যাচাই জরুরি (1টি পত্রিকা)
-  - Al Jazeera: https://www.aljazeera.com/news/2026/12/18/serbia-raises-death-toll-from-arms-factory-explosions-to-16-people?traffic_source=rss
 
 - **Sex Is Not a ‘Marital Duty,’ New French Law Makes Clear**
   - অবস্থা: ⚠ একক সূত্র, যাচাই জরুরি (1টি পত্রিকা)
@@ -773,25 +828,25 @@
   - অবস্থা: ⚠ একক সূত্র, যাচাই জরুরি (1টি পত্রিকা)
   - France 24: https://www.france24.com/en/tv-shows/access-asia/20261218-southeast-asians-tricked-into-fighting-for-russia-in-ukraine
 
-- **Spanish judge drops Betancourt investigation for now over missing US testimony**
+- **Southeast Asia’s haze isn’t inevitable. So why won’t it end?**
   - অবস্থা: ⚠ একক সূত্র, যাচাই জরুরি (1টি পত্রিকা)
-  - The Straits Times: https://www.straitstimes.com/world/europe/spanish-judge-drops-betancourt-investigation-for-now-over-missing-us-testimony
+  - South China Morning Post: https://www.scmp.com/week-asia/health-environment/article/3378629/southeast-asias-haze-isnt-inevitable-so-why-wont-it-end
 
-- **Sudan seeks automatic 2030 World Cup berth on humanitarian grounds**
+- **Strong Hokkaido quake prompts rare advisory for subsequent temblor**
   - অবস্থা: ⚠ একক সূত্র, যাচাই জরুরি (1টি পত্রিকা)
-  - Channel NewsAsia: https://www.channelnewsasia.com/sport/sudan-seeks-automatic-2030-world-cup-berth-humanitarian-grounds-6726391
+  - The Japan Times: https://www.japantimes.co.jp/news/2026/12/19/japan/hokkaido-quake-december/
 
 - **Surprising Browns and Giants prepare for clash of playoff contenders**
   - অবস্থা: ⚠ একক সূত্র, যাচাই জরুরি (1টি পত্রিকা)
   - The Japan Times: https://www.japantimes.co.jp/sports/2026/12/18/more-sports/browns-giants-playoff-contenders/
 
-- **Takeover target Imperial should seek £52 a share or walk away, investor says**
-  - অবস্থা: ⚠ একক সূত্র, যাচাই জরুরি (1টি পত্রিকা)
-  - Channel NewsAsia: https://www.channelnewsasia.com/business/takeover-target-imperial-should-seek-ps52-share-or-walk-away-investor-says-6726211
-
 - **Tanzania flood death toll rises to seven after heavy rains**
   - অবস্থা: ⚠ একক সূত্র, যাচাই জরুরি (1টি পত্রিকা)
   - Africanews: http://www.africanews.com/2026/12/18/tanzania-flood-death-toll-rises-to-seven-after-heavy-rains/
+
+- **Tehran denies links to two Iranians sentenced to prison in UK for spying**
+  - অবস্থা: ⚠ একক সূত্র, যাচাই জরুরি (1টি পত্রিকা)
+  - Middle East Eye: https://www.middleeasteye.net/live-blog/live-blog-update/tehran-denies-links-two-iranians-sentenced-prison-uk-spying
 
 - **Tennessee family wins $50,000 jury award after Halloween crash; insurer must pay remaining $25,000**
   - অবস্থা: ⚠ একক সূত্র, যাচাই জরুরি (1টি পত্রিকা)
@@ -829,25 +884,41 @@
   - অবস্থা: ⚠ একক সূত্র, যাচাই জরুরি (1টি পত্রিকা)
   - Euronews: https://www.euronews.com/video/2026/12/18/thousands-of-cuban-pilgrims-crawl-to-san-lazaro-shrine
 
-- **Trump threatens to pull troops from South Korea unless Seoul pays more**
+- **Trump calls Taiwan-made chips 'made in China'**
   - অবস্থা: ⚠ একক সূত্র, যাচাই জরুরি (1টি পত্রিকা)
-  - The Straits Times: https://www.straitstimes.com/world/trump-threatens-to-pull-troops-from-south-korea-unless-seoul-pays-more
+  - DW News: https://www.dw.com/en/trump-calls-taiwan-made-chips-made-in-china/a-80265398?maca=en-rss-en-all-1573-rdf
 
-- **Trump vetoes Epstein bill. And, SCOTUS to hear DOJ's appeal of E. Jean Carroll's case**
-  - অবস্থা: ⚠ একক সূত্র, যাচাই জরুরি (1টি পত্রিকা)
-  - NPR: https://www.npr.org/2026/12/17/g-s1-159899/up-first-newsletter-jeffrey-epstein-transparency-bill-trump-e-jean-carroll-howard-lutnick
-
-- **Trump’s Epstein bill veto was ‘worst thing he could have done for country, party and himself’, says critic Thomas Massie – US politics live**
+- **Trump claims his Epstein bill veto was ‘popular’ with Republican lawmakers who called to thank him – live**
   - অবস্থা: ⚠ একক সূত্র, যাচাই জরুরি (1টি পত্রিকা)
   - The Guardian: https://www.theguardian.com/us-news/live/2026/dec/18/donald-trump-corey-booker-jeffrey-epstein-files-doj-congress-latest-news-updates
+
+- **Trump tells South Korean president US troops will be pulled unless trade deficit reduced**
+  - অবস্থা: ⚠ একক সূত্র, যাচাই জরুরি (1টি পত্রিকা)
+  - The Guardian: https://www.theguardian.com/world/2026/dec/19/trump-tells-south-korean-president-us-troops-will-be-pulled-unless-trade-deficit-reduced
+
+- **Trump threatens to pull US troops in meeting with South Korean leader**
+  - অবস্থা: ⚠ একক সূত্র, যাচাই জরুরি (1টি পত্রিকা)
+  - Al Jazeera: https://www.aljazeera.com/video/newsfeed/2026/12/19/trump-threatens-to-pull-us-troops-in-meeting-with-south-korean-leader?traffic_source=rss
+
+- **Trump threatens to pull troops from South Korea unless Seoul pays more**
+  - অবস্থা: ⚠ একক সূত্র, যাচাই জরুরি (1টি পত্রিকা)
+  - The Straits Times: https://www.straitstimes.com/world/united-states/trump-threatens-to-pull-troops-from-south-korea-unless-seoul-pays-more
 
 - **Turn Your Rising Home Equity Into Cash You Can Use**
   - অবস্থা: ⚠ একক সূত্র, যাচাই জরুরি (1টি পত্রিকা)
   - CNN: https://www.lendingtree.com/?splitterid=home-equity&cproduct=he&cchannel=content&csource=cnn&cmethod=heform&ccreative=risingequitycash_housemoneystack&placement_name=sectionfronts&ad_headline=risingequitycash&ad_image_name=housemoneystack&ctype=sectionfronts&bdst=revshare&mtaid=AC53E&esourceid=6348616
 
+- **Two Palestinians killed in Israeli airstrike on Gaza's Maghazi refugee camp**
+  - অবস্থা: ⚠ একক সূত্র, যাচাই জরুরি (1টি পত্রিকা)
+  - Middle East Eye: https://www.middleeasteye.net/live-blog/live-blog-update/two-palestinians-killed-israeli-airstrike-gazas-maghazi-refugee-camp
+
 - **Two dinosaurs trapped in mud 200 million years ago reveal new prehistoric species in Switzerland**
   - অবস্থা: ⚠ একক সূত্র, যাচাই জরুরি (1টি পত্রিকা)
   - The Times of India: https://timesofindia.indiatimes.com/science/archaeology/two-six-metre-dinosaurs-became-trapped-in-mud-more-than-200-million-years-ago-scientists-studying-their-entwined-skeletons-in-switzerland-have-also-identified-two-previously-unknown-species-of-flying-reptiles/articleshow/136859041.cms
+
+- **U.K. Court Suspends Wife’s Power of Attorney Over British Explorer Ranulph Fiennes**
+  - অবস্থা: ⚠ একক সূত্র, যাচাই জরুরি (1টি পত্রিকা)
+  - The New York Times: https://www.nytimes.com/2026/12/18/world/europe/ranulph-fiennes-uk.html
 
 - **U.K.’s Burnham seeks to replace 700-year-old House of Lords with elected senate**
   - অবস্থা: ⚠ একক সূত্র, যাচাই জরুরি (1টি পত্রিকা)
@@ -857,13 +928,9 @@
   - অবস্থা: ⚠ একক সূত্র, যাচাই জরুরি (1টি পত্রিকা)
   - NPR: https://www.npr.org/2026/12/18/nx-s1-6081624/un-secretary-general-antonio-guterres
 
-- **U.S. says China inaccurately quoted Trump on Taiwan**
+- **UK PM wants to replace the unelected chamber with an elected Senate**
   - অবস্থা: ⚠ একক সূত্র, যাচাই জরুরি (1টি পত্রিকা)
-  - The Japan Times: https://www.japantimes.co.jp/news/2026/12/18/asia-pacific/politics/us-china-trump-taiwan-lai/
-
-- **UK PM Burnham says half-size senate to replace House of Lords**
-  - অবস্থা: ⚠ একক সূত্র, যাচাই জরুরি (1টি পত্রিকা)
-  - DW News: https://www.dw.com/en/uk-pm-burnham-says-half-size-senate-to-replace-house-of-lords/a-80261159?maca=en-rss-en-all-1573-rdf
+  - France 24: https://www.france24.com/en/tv-shows/spotlight/20261218-uk-pm-wants-to-replace-the-unelected-chamber-with-an-elected-senate
 
 - **UK politics: ‘I sent 10-year plan to the king in advance,’ says Burnham – as it happened**
   - অবস্থা: ⚠ একক সূত্র, যাচাই জরুরি (1টি পত্রিকা)
@@ -873,69 +940,73 @@
   - অবস্থা: ⚠ একক সূত্র, যাচাই জরুরি (1টি পত্রিকা)
   - Euronews: https://www.euronews.com/2026/12/18/un-p5-divided-between-themselves-amid-deadlock-for-secretary-general-says-expert
 
-- **UN approves UNIFIL withdrawal from Lebanon after nearly 50 years**
+- **UN Security Council agrees to a senior UN official as caretaker after failing to pick a new leader**
   - অবস্থা: ⚠ একক সূত্র, যাচাই জরুরি (1টি পত্রিকা)
-  - Al Jazeera: https://www.aljazeera.com/video/newsfeed/2026/12/18/18-12-clip-unifil-withdrawal-lebanon?traffic_source=rss
+  - The Straits Times: https://www.straitstimes.com/world/un-security-council-agrees-to-a-senior-un-official-as-caretaker-after-failing-to-pick-a-new-leader
 
 - **UN peacekeepers to phase out Lebanon withdrawal over next year**
   - অবস্থা: ⚠ একক সূত্র, যাচাই জরুরি (1টি পত্রিকা)
   - BBC News: https://www.bbc.co.uk/news/articles/c65y1yde4ke1o?at_medium=RSS&at_campaign=rss
 
+- **UN to pick caretaker chief after no deal on secretary-general, diplomat says**
+  - অবস্থা: ⚠ একক সূত্র, যাচাই জরুরি (1টি পত্রিকা)
+  - The Straits Times: https://www.straitstimes.com/world/un-to-pick-caretaker-chief-after-no-deal-on-secretary-general-diplomat-says
+
 - **US Congress overrides Trump's Epstein veto in humiliating rebuke**
   - অবস্থা: ⚠ একক সূত্র, যাচাই জরুরি (1টি পত্রিকা)
   - France 24: https://www.france24.com/en/video/20261218-us-congress-overrides-trump-s-epstein-veto-in-humiliating-rebuke
 
-- **US adds 47 entities to trade blacklist, including Megaspeed subsidiary**
+- **US Congress passes bills to fast-track Taiwan arms sales, tighten Chinese land buys**
   - অবস্থা: ⚠ একক সূত্র, যাচাই জরুরি (1টি পত্রিকা)
-  - Al Jazeera: https://www.aljazeera.com/economy/2026/12/18/us-adds-47-entities-to-trade-blacklist-including-megaspeed-subsidiary?traffic_source=rss
+  - South China Morning Post: https://www.scmp.com/news/china/diplomacy/article/3378685/us-congress-passes-bills-fast-track-taiwan-arms-sales-tighten-chinese-land-buys
+
+- **US blacklists Megaspeed Indonesia, a cloud provider at centre of Nvidia scandal**
+  - অবস্থা: ⚠ একক সূত্র, যাচাই জরুরি (1টি পত্রিকা)
+  - Channel NewsAsia: https://www.channelnewsasia.com/world/megaspeed-indonesia-us-blacklist-nvidia-6726436
 
 - **US death row inmate who had three 'last meals' walks free after plea deal**
   - অবস্থা: ⚠ একক সূত্র, যাচাই জরুরি (1টি পত্রিকা)
   - Euronews: https://www.euronews.com/2026/12/18/us-death-row-inmate-who-had-three-last-meals-walks-free-after-plea-deal
 
-- **US fans enjoy 'Dunesday' as blockbuster films released on same day**
+- **US defence bill stalls over Iran war, putting China chip curbs in jeopardy**
   - অবস্থা: ⚠ একক সূত্র, যাচাই জরুরি (1টি পত্রিকা)
-  - BBC News: https://www.bbc.co.uk/news/videos/cqzjrjyk3ze9o?at_medium=RSS&at_campaign=rss
+  - South China Morning Post: https://www.scmp.com/news/us/politics/article/3378684/us-defence-bill-stalls-over-iran-war-putting-china-chip-curbs-jeopardy
 
 - **US government to extend Trump tariff refunds to small importers**
   - অবস্থা: ⚠ একক সূত্র, যাচাই জরুরি (1টি পত্রিকা)
   - Al Jazeera: https://www.aljazeera.com/economy/2026/12/18/us-government-to-extend-trump-tariff-refunds-to-small-importers?traffic_source=rss
 
-- **US judge strikes down Trump policy of holding migrants at Guantanamo Bay**
+- **US issues new Iran-related sanctions targeting petroleum and petrochemical products trade**
   - অবস্থা: ⚠ একক সূত্র, যাচাই জরুরি (1টি পত্রিকা)
-  - The Straits Times: https://www.straitstimes.com/world/us-judge-strikes-down-trump-policy-of-holding-migrants-at-guantanamo-bay
+  - Middle East Eye: https://www.middleeasteye.net/live-blog/live-blog-update/us-issues-new-iran-related-sanctions-targeting-petroleum-and
 
-- **US lawmakers press FIFA for details on Netflix World Cup deal**
+- **US soldier convicted of wire fraud in case involving bets on Maduro’s ouster in Venezuela**
   - অবস্থা: ⚠ একক সূত্র, যাচাই জরুরি (1টি পত্রিকা)
-  - Channel NewsAsia: https://www.channelnewsasia.com/business/us-lawmakers-press-fifa-details-netflix-world-cup-deal-6726271
+  - The Straits Times: https://www.straitstimes.com/world/united-states/us-soldier-convicted-of-wire-fraud-in-case-involving-bets-on-maduros-ouster-in-venezuela
 
-- **US man who faced nine execution dates told by judge he can walk free from court**
+- **US soldier found guilty of wire fraud in $400,000 bet on Maduro's ouster**
   - অবস্থা: ⚠ একক সূত্র, যাচাই জরুরি (1টি পত্রিকা)
-  - BBC News: https://www.bbc.co.uk/news/articles/cmkgvvgqwwwno?at_medium=RSS&at_campaign=rss
+  - BBC News: https://www.bbc.co.uk/news/articles/cwkgrrjdgek1o?at_medium=RSS&at_campaign=rss
+
+- **US stocks close higher for third day but Micron weighs on chip rally**
+  - অবস্থা: ⚠ একক সূত্র, যাচাই জরুরি (1টি পত্রিকা)
+  - Channel NewsAsia: https://www.channelnewsasia.com/business/us-stocks-close-higher-third-day-micron-weighs-chip-rally-6724531
 
 - **Uganda plans to cut its domestic borrowing to fund public spending**
   - অবস্থা: ⚠ একক সূত্র, যাচাই জরুরি (1টি পত্রিকা)
   - Africanews: http://www.africanews.com/2026/12/18/uganda-plans-to-cut-its-domestic-borrowing-to-fund-public-spending/
 
-- **Ukraine hits Crimea bridge to Russia with fresh strike**
-  - অবস্থা: ⚠ একক সূত্র, যাচাই জরুরি (1টি পত্রিকা)
-  - Channel NewsAsia: https://www.channelnewsasia.com/world/russia-ukraine-strike-crimea-bridge-6726281
-
-- **Ukraine hits Crimea’s Kerch Bridge again as Zelensky urges extended ceasefire**
-  - অবস্থা: ⚠ একক সূত্র, যাচাই জরুরি (1টি পত্রিকা)
-  - South China Morning Post: https://www.scmp.com/news/world/russia-central-asia/article/3378677/ukraine-hits-crimeas-kerch-bridge-again-zelensky-urges-extended-ceasefire
-
 - **Ukraine strikes Russian bridge to Crimea, Russia says**
   - অবস্থা: ⚠ একক সূত্র, যাচাই জরুরি (1টি পত্রিকা)
   - BBC News: https://www.bbc.co.uk/news/articles/cvglrr7804rro?at_medium=RSS&at_campaign=rss
 
-- **Under their wing: the human ‘mothers’ who led an ibis odyssey**
-  - অবস্থা: ⚠ একক সূত্র, যাচাই জরুরি (1টি পত্রিকা)
-  - The Japan Times: https://www.japantimes.co.jp/environment/2026/12/18/wildlife/ibis-odyssey/
-
 - **V'landys intervenes to end Wests Tigers boardroom stoush**
   - অবস্থা: ⚠ একক সূত্র, যাচাই জরুরি (1টি পত্রিকা)
   - ABC News Australia: https://www.abc.net.au/news/2026-12-18/pvl-intervenes-to-end-wests-tigers-boardroom-dramas/107518068
+
+- **Vietnam's Vietjet to take delivery of 14 new Airbus, Boeing aircraft over 2 weeks**
+  - অবস্থা: ⚠ একক সূত্র, যাচাই জরুরি (1টি পত্রিকা)
+  - Channel NewsAsia: https://www.channelnewsasia.com/business/vietnams-vietjet-take-delivery-14-new-airbus-boeing-aircraft-over-2-weeks-6726556
 
 - **Want Cash Out of Your Home? Here Are Your Best Options**
   - অবস্থা: ⚠ একক সূত্র, যাচাই জরুরি (1টি পত্রিকা)
@@ -957,6 +1028,14 @@
   - অবস্থা: ⚠ একক সূত্র, যাচাই জরুরি (1টি পত্রিকা)
   - The Washington Post: https://www.washingtonpost.com/world/interactive/2026/12/18/what-daily-life-looks-like-cuba-us-pressure-chokes-economy/
 
+- **What raising a child prodigy looks like: The cost, pressures and challenges alongside talent**
+  - অবস্থা: ⚠ একক সূত্র, যাচাই জরুরি (1টি পত্রিকা)
+  - Channel NewsAsia: https://www.channelnewsasia.com/cna-insider/insider/child-prodigy-cost-pressures-talent-call-us-wunderkind-6719586
+
+- **What will happen to Epstein files after Congress overrides Trump veto?**
+  - অবস্থা: ⚠ একক সূত্র, যাচাই জরুরি (1টি পত্রিকা)
+  - DW News: https://www.dw.com/en/what-will-happen-to-epstein-files-after-congress-overrides-trump-veto/a-80264884?maca=en-rss-en-all-1573-rdf
+
 - **When ‘The Nutcracker’ premiered, critics hated it**
   - অবস্থা: ⚠ একক সূত্র, যাচাই জরুরি (1টি পত্রিকা)
   - The Washington Post: https://www.washingtonpost.com/world/2026/12/18/when-nutcracker-premiered-critics-hated-it/
@@ -965,25 +1044,21 @@
   - অবস্থা: ⚠ একক সূত্র, যাচাই জরুরি (1টি পত্রিকা)
   - The Straits Times: https://www.straitstimes.com/world/while-you-were-sleeping-5-stories-you-might-have-missed-dec-19-2026
 
-- **Will Philippines’ Marcos pick vice-president who won’t ‘outshine’ him?**
-  - অবস্থা: ⚠ একক সূত্র, যাচাই জরুরি (1টি পত্রিকা)
-  - South China Morning Post: https://www.scmp.com/week-asia/politics/article/3378667/will-philippines-marcos-pick-vice-president-who-wont-outshine-him
-
 - **With Wary Eye on China, Japan Increases Military Spending to Record $410 Billion**
   - অবস্থা: ⚠ একক সূত্র, যাচাই জরুরি (1টি পত্রিকা)
   - The New York Times: https://www.nytimes.com/2026/12/18/world/asia/japan-china-takaichi-military-defense.html
+
+- **With sky-high airfares, where are Hongkongers headed this Christmas?**
+  - অবস্থা: ⚠ একক সূত্র, যাচাই জরুরি (1টি পত্রিকা)
+  - South China Morning Post: https://www.scmp.com/news/hong-kong/hong-kong-economy/article/3378526/sky-high-airfares-where-are-hongkongers-headed-christmas
 
 - **Woman very seriously injured on ride at Glasgow indoor carnival**
   - অবস্থা: ⚠ একক সূত্র, যাচাই জরুরি (1টি পত্রিকা)
   - The Guardian: https://www.theguardian.com/uk-news/2026/dec/18/glasgow-indoor-carnival-evacuated-after-people-injured-on-ride
 
-- **Work begins on mother ship for underwater ‘space station’ in South China Sea**
+- **Yen slips as BOJ’s Ueda struggles to ‘out-hawk’ Fed**
   - অবস্থা: ⚠ একক সূত্র, যাচাই জরুরি (1টি পত্রিকা)
-  - South China Morning Post: https://www.scmp.com/news/china/science/article/3378650/work-begins-mother-ship-underwater-space-station-south-china-sea
-
-- **Yemen's Houthis say they targeted energy facilities across Saudi Arabia**
-  - অবস্থা: ⚠ একক সূত্র, যাচাই জরুরি (1টি পত্রিকা)
-  - The Straits Times: https://www.straitstimes.com/world/middle-east/yemens-houthis-say-they-targeted-energy-facilities-across-saudi-arabia
+  - The Japan Times: https://www.japantimes.co.jp/business/2026/12/19/markets/yen-slips-boj-ueda-fed/
 
 - **Zambia opposition leader granted bail but remains behind bars**
   - অবস্থা: ⚠ একক সূত্র, যাচাই জরুরি (1টি পত্রিকা)
@@ -1069,25 +1144,17 @@
   - অবস্থা: ⚠ একক সূত্র, যাচাই জরুরি (1টি পত্রিকা)
   - The Times of India: https://timesofindia.indiatimes.com/world/us/11-years-in-us-packed-life-into-4-suitcases-indian-techie-with-approved-i-140-returns-home-after-layoff-sells-car-at-loss-as-60-day-h-1b-clock-runs-out/articleshow/136862880.cms
 
-- **‘Embarrassingly dumb’: Republicans rebuke Trump veto of Epstein files bill**
+- **‘Bibles, babies, borders and bullets’: Pete Hegseth sums up worldview in bizarre Turning Point speech**
   - অবস্থা: ⚠ একক সূত্র, যাচাই জরুরি (1টি পত্রিকা)
-  - The Guardian: https://www.theguardian.com/us-news/2026/dec/18/republican-response-trump-epstein-files-transparency-act-ii
+  - The Guardian: https://www.theguardian.com/us-news/2026/dec/18/pete-hegseth-turning-point-speech
 
 - **‘Keep it to sports’: Naqvi responds to Indian uproar as PSL attracts IPL-bound stars**
   - অবস্থা: ⚠ একক সূত্র, যাচাই জরুরি (1টি পত্রিকা)
   - Dawn: https://www.dawn.com/news/2052118/keep-it-to-sports-naqvi-responds-to-indian-uproar-as-psl-attracts-ipl-bound-stars
 
-- **‘Kidults’ make their mark on toy market**
-  - অবস্থা: ⚠ একক সূত্র, যাচাই জরুরি (1টি পত্রিকা)
-  - The Japan Times: https://www.japantimes.co.jp/business/2026/12/18/companies/kidults-japan-toy-market/
-
 - **‘Prostitute politics’: When Japanese rumors return as foreign news**
   - অবস্থা: ⚠ একক সূত্র, যাচাই জরুরি (1টি পত্রিকা)
   - The Japan Times: https://www.japantimes.co.jp/commentary/2026/12/18/japan/japan-prostitute-politics/
-
-- **‘We are one’: Hundreds gather in NYC to mourn Chinese immigrant Jacky Liang**
-  - অবস্থা: ⚠ একক সূত্র, যাচাই জরুরি (1টি পত্রিকা)
-  - Al Jazeera: https://www.aljazeera.com/news/2026/12/18/we-are-one-hundreds-gather-in-nyc-to-mourn-chinese-immigrant-jacky-liang?traffic_source=rss
 
 - **‘সাকিবের খেলার অধিকার আছে, খেলা আটকে দেওয়া ঠিক হবে না’**
   - অবস্থা: ⚠ একক সূত্র, যাচাই জরুরি (1টি পত্রিকা)
